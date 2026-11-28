@@ -17292,7 +17292,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الالماني x",
+    "league": "الدوري الالماني",
     "title": "دورتموند × باير ليفركوزن",
     "time": "2026-11-29T20:30:00",
     "team1": {
@@ -17304,7 +17304,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/7151690288816.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      },
+      {
+        "name": "ALWAN 6",
+        "url": "go:ALWAN6"
+      }
+    ]
   },
   {
     "league": "الدوري البرازيلي x",
