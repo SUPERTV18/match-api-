@@ -16854,7 +16854,7 @@
     ]
   },
   {
-    "league": "الدوري الانجليزي x",
+    "league": "الدوري الانجليزي",
     "title": "كريستال بالاس × هال سيتي",
     "time": "2026-11-29T16:05:00",
     "team1": {
@@ -16866,7 +16866,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "FHD",
+        "url": "go:Bein4hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein4hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein4sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein4low"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي x",
