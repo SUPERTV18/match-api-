@@ -17263,5 +17263,95 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "سيول × ملبورن",
+    "time": "2026-12-02T12:00:00",
+    "team1": {
+      "name": "سيول",
+      "flag": "https://imgs.ysscores.com/teams/128/8881751235958.png"
+    },
+    "team2": {
+      "name": "ملبورن",
+      "flag": "https://imgs.ysscores.com/teams/128/291739527561.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "فيتيل × بيرسيب باندونغ",
+    "time": "2026-12-02T12:00:00",
+    "team1": {
+      "name": "فيتيل",
+      "flag": "https://imgs.ysscores.com/teams/128/17871748833612.png"
+    },
+    "team2": {
+      "name": "بيرسيب باندونغ",
+      "flag": "https://imgs.ysscores.com/teams/128/181723922917.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "الجونة × الشرقية إنبي",
+    "time": "2026-12-02T17:00:00",
+    "team1": {
+      "name": "الجونة",
+      "flag": "https://imgs.ysscores.com/teams/128/3751731169729.png"
+    },
+    "team2": {
+      "name": "الشرقية إنبي",
+      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "سيراميكا × غزل المحلة",
+    "time": "2026-12-02T17:00:00",
+    "team1": {
+      "name": "سيراميكا",
+      "flag": "https://imgs.ysscores.com/teams/128/631694081965.png"
+    },
+    "team2": {
+      "name": "غزل المحلة",
+      "flag": "https://imgs.ysscores.com/teams/128/9801725831886.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "السويس بتروجيت × أبو قير",
+    "time": "2026-12-02T20:00:00",
+    "team1": {
+      "name": "السويس بتروجيت",
+      "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
+    },
+    "team2": {
+      "name": "أبو قير",
+      "flag": "https://imgs.ysscores.com/teams/128/8611715098753.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "نادي زد × وادي دجلة",
+    "time": "2026-12-02T20:00:00",
+    "team1": {
+      "name": "نادي زد",
+      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
+    },
+    "team2": {
+      "name": "وادي دجلة",
+      "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
