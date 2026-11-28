@@ -16727,7 +16727,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الايطالي x",
+    "league": "الدوري الايطالي",
     "title": "ساسولو × نابولي",
     "time": "2026-11-29T16:00:00",
     "team1": {
@@ -16739,7 +16739,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/9521720636634.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:Premfhd1"
+      },
+      {
+        "name": "HD",
+        "url": "go:Premhd1"
+      },
+      {
+        "name": "SHASHA",
+        "url": "go:SHASHA2"
+      }
+    ]
   },
   {
     "league": "دوري نجوم العراق x",
