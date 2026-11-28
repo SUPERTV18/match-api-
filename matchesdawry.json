@@ -17029,7 +17029,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الايطالي x",
+    "league": "الدوري الايطالي",
     "title": "روما × مونزا",
     "time": "2026-11-29T19:00:00",
     "team1": {
@@ -17041,7 +17041,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/5671690283001.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:Premfhd1"
+      },
+      {
+        "name": "HD",
+        "url": "go:Premhd1"
+      },
+      {
+        "name": "SHASHA",
+        "url": "go:SHASHA2"
+      }
+    ]
   },
   {
     "league": "الدوري الاسباني x",
