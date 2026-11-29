@@ -17698,5 +17698,125 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "أديلايد × باثوم يونايتد",
+    "time": "2026-12-03T12:00:00",
+    "team1": {
+      "name": "أديلايد",
+      "flag": "https://imgs.ysscores.com/teams/128/17858823043985.png"
+    },
+    "team2": {
+      "name": "باثوم يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/7271692706800.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "ليون سيتي × تاي بو",
+    "time": "2026-12-03T12:00:00",
+    "team1": {
+      "name": "ليون سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/8571690370561.png"
+    },
+    "team2": {
+      "name": "تاي بو",
+      "flag": "https://imgs.ysscores.com/teams/128/3541755287068.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "ماتشيدا زيلفيا × تامبينس",
+    "time": "2026-12-03T12:00:00",
+    "team1": {
+      "name": "ماتشيدا زيلفيا",
+      "flag": "https://imgs.ysscores.com/teams/128/8161755286167.png"
+    },
+    "team2": {
+      "name": "تامبينس",
+      "flag": "https://imgs.ysscores.com/teams/128/401723922990.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "شانغهاي × سفاي راينج",
+    "time": "2026-12-03T12:00:00",
+    "team1": {
+      "name": "شانغهاي",
+      "flag": "https://imgs.ysscores.com/teams/128/1941690370505.png"
+    },
+    "team2": {
+      "name": "سفاي راينج",
+      "flag": "https://imgs.ysscores.com/teams/128/7621730502440.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "كيتشي × كوتشينغ",
+    "time": "2026-12-03T14:15:00",
+    "team1": {
+      "name": "كيتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/9111693170581.png"
+    },
+    "team2": {
+      "name": "كوتشينغ",
+      "flag": "https://imgs.ysscores.com/teams/128/17871746085188.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "بنوم بنه × غانغون",
+    "time": "2026-12-03T14:15:00",
+    "team1": {
+      "name": "بنوم بنه",
+      "flag": "https://imgs.ysscores.com/teams/128/8951694355244.png"
+    },
+    "team2": {
+      "name": "غانغون",
+      "flag": "https://imgs.ysscores.com/teams/128/6441757947791.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "بترول أسيوط × المقاولون العرب",
+    "time": "2026-12-03T17:00:00",
+    "team1": {
+      "name": "بترول أسيوط",
+      "flag": "https://imgs.ysscores.com/teams/128/5831736286055.png"
+    },
+    "team2": {
+      "name": "المقاولون العرب",
+      "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس عاصمة مصر x",
+    "title": "طلائع الجيش × الإتحاد",
+    "time": "2026-12-03T20:00:00",
+    "team1": {
+      "name": "طلائع الجيش",
+      "flag": "https://imgs.ysscores.com/teams/128/5871731000840.png"
+    },
+    "team2": {
+      "name": "الإتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
