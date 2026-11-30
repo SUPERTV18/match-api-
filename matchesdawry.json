@@ -17792,7 +17792,7 @@
     ]
   },
   {
-    "league": "كأس عاصمة مصر x",
+    "league": "كأس عاصمة مصر",
     "title": "بيراميدز × مودرن سبورت",
     "time": "2026-12-01T20:00:00",
     "team1": {
@@ -17804,7 +17804,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2 x",
