@@ -17792,6 +17792,36 @@
     ]
   },
   {
+    "league": "كأس ألمانيا",
+    "title": "شتوتجارت × دينامو دريسدين",
+    "time": "2026-12-01T19:00:00",
+    "team1": {
+      "name": "شتوتجارت",
+      "flag": "https://imgs.ysscores.com/teams/128/8731690288819.png"
+    },
+    "team2": {
+      "name": "دينامو دريسدين",
+      "flag": "https://imgs.ysscores.com/teams/128/8521723997829.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا",
+    "title": "هولشتاين كيل × كولن",
+    "time": "2026-12-01T19:00:00",
+    "team1": {
+      "name": "هولشتاين كيل",
+      "flag": "https://imgs.ysscores.com/teams/128/6261690370514.png"
+    },
+    "team2": {
+      "name": "كولن",
+      "flag": "https://imgs.ysscores.com/teams/128/2071690288818.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "كأس عاصمة مصر",
     "title": "بيراميدز × مودرن سبورت",
     "time": "2026-12-01T20:00:00",
@@ -17810,6 +17840,81 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "كأس الكونفيدرالية",
+    "title": "شباب بلوزداد × الجمارك",
+    "time": "2026-12-01T21:00:00",
+    "team1": {
+      "name": "شباب بلوزداد",
+      "flag": "https://imgs.ysscores.com/teams/128/17843043734495.png"
+    },
+    "team2": {
+      "name": "الجمارك",
+      "flag": "https://imgs.ysscores.com/teams/128/4581745618172.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا",
+    "title": "بايرن ميونخ × هرتا برلين",
+    "time": "2026-12-01T21:45:00",
+    "team1": {
+      "name": "بايرن ميونخ",
+      "flag": "https://imgs.ysscores.com/teams/128/2351690288818.png"
+    },
+    "team2": {
+      "name": "هرتا برلين",
+      "flag": "https://imgs.ysscores.com/teams/128/981690370515.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا",
+    "title": "مونشنغلادباخ × دارمشتات",
+    "time": "2026-12-01T21:45:00",
+    "team1": {
+      "name": "مونشنغلادباخ",
+      "flag": "https://imgs.ysscores.com/teams/128/4571690288818.png"
+    },
+    "team2": {
+      "name": "دارمشتات",
+      "flag": "https://imgs.ysscores.com/teams/128/3791690288817.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "كوفنتري × إيبسويتش",
+    "time": "2026-12-01T22:00:00",
+    "team1": {
+      "name": "كوفنتري",
+      "flag": "https://imgs.ysscores.com/teams/128/3861690370535.png"
+    },
+    "team2": {
+      "name": "إيبسويتش",
+      "flag": "https://imgs.ysscores.com/teams/128/8291690370545.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس إيطاليا",
+    "title": "إنتر ميلان × جنوى",
+    "time": "2026-12-01T22:00:00",
+    "team1": {
+      "name": "إنتر ميلان",
+      "flag": "https://imgs.ysscores.com/teams/128/3101690283003.png"
+    },
+    "team2": {
+      "name": "جنوى",
+      "flag": "https://imgs.ysscores.com/teams/128/1891690283004.png"
+    },
+    "extra": false,
+    "channels": []
   },
   {
     "league": "دوري ابطال اسيا 2 x",
