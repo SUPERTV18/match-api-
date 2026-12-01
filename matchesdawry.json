@@ -17828,7 +17828,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/2071690288818.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:adsp2"
+      }
+    ]
   },
   {
     "league": "كأس عاصمة مصر",
