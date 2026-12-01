@@ -18470,7 +18470,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاسباني x",
+    "league": "الدوري الاسباني",
     "title": "برشلونة × أتلتيكو مدريد",
     "time": "2026-12-02T22:30:00",
     "team1": {
@@ -18482,7 +18482,36 @@
       "flag": "https://imgs.ysscores.com/teams/128/1431719588699.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 1",
+        "url": "go:supertv1"
+      },
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "TOD",
+        "url": "go:TOD11"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein1hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein1hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein1sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein1low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2 x",
