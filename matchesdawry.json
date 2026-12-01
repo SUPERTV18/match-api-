@@ -17804,7 +17804,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/8521723997829.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:adsp1"
+      }
+    ]
   },
   {
     "league": "كأس ألمانيا",
