@@ -18458,7 +18458,7 @@
     "channels": []
   },
   {
-    "league": "كأس إيطاليا x",
+    "league": "كأس إيطاليا",
     "title": "كومو × كريمونيسي",
     "time": "2026-12-02T22:00:00",
     "team1": {
@@ -18470,7 +18470,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/5011690370508.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC Action",
+        "url": "go:mbcaction"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي x",
