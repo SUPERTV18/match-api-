@@ -18167,6 +18167,36 @@
     "channels": []
   },
   {
+    "league": "كأس ألمانيا x",
+    "title": "باير ليفركوزن × لايبزيج",
+    "time": "2026-12-02T19:00:00",
+    "team1": {
+      "name": "باير ليفركوزن",
+      "flag": "https://imgs.ysscores.com/teams/128/7151690288816.png"
+    },
+    "team2": {
+      "name": "لايبزيج",
+      "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا x",
+    "title": "كايزرسلاوترن × فرايبورغ",
+    "time": "2026-12-02T19:00:00",
+    "team1": {
+      "name": "كايزرسلاوترن",
+      "flag": "https://imgs.ysscores.com/teams/128/4231690370521.png"
+    },
+    "team2": {
+      "name": "فرايبورغ",
+      "flag": "https://imgs.ysscores.com/teams/128/4771690288817.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "كأس عاصمة مصر x",
     "title": "السويس بتروجيت × أبو قير",
     "time": "2026-12-02T20:00:00",
@@ -18192,6 +18222,201 @@
     "team2": {
       "name": "وادي دجلة",
       "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني x",
+    "title": "ريال سوسيداد × ريال مدريد",
+    "time": "2026-12-02T20:00:00",
+    "team1": {
+      "name": "ريال سوسيداد",
+      "flag": "https://imgs.ysscores.com/teams/128/9441690196745.png"
+    },
+    "team2": {
+      "name": "ريال مدريد",
+      "flag": "https://imgs.ysscores.com/teams/128/1871690196746.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "تشيلسي × كريستال بالاس",
+    "time": "2026-12-02T21:30:00",
+    "team1": {
+      "name": "تشيلسي",
+      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png"
+    },
+    "team2": {
+      "name": "كريستال بالاس",
+      "flag": "https://imgs.ysscores.com/teams/128/6121690118883.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "هال سيتي × نوتينغهام",
+    "time": "2026-12-02T21:30:00",
+    "team1": {
+      "name": "هال سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
+    },
+    "team2": {
+      "name": "نوتينغهام",
+      "flag": "https://imgs.ysscores.com/teams/128/7741690119007.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "ليفربول × سندرلاند",
+    "time": "2026-12-02T21:30:00",
+    "team1": {
+      "name": "ليفربول",
+      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png"
+    },
+    "team2": {
+      "name": "سندرلاند",
+      "flag": "https://imgs.ysscores.com/teams/128/10001690823905.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "مان سيتي × ليدز يونايتد",
+    "time": "2026-12-02T21:30:00",
+    "team1": {
+      "name": "مان سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png"
+    },
+    "team2": {
+      "name": "ليدز يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا x",
+    "title": "فرانكفورت × دورتموند",
+    "time": "2026-12-02T21:45:00",
+    "team1": {
+      "name": "فرانكفورت",
+      "flag": "https://imgs.ysscores.com/teams/128/231690288818.png"
+    },
+    "team2": {
+      "name": "دورتموند",
+      "flag": "https://imgs.ysscores.com/teams/128/4201690288818.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ألمانيا x",
+    "title": "بوخوم × أوجسبورغ",
+    "time": "2026-12-02T21:45:00",
+    "team1": {
+      "name": "بوخوم",
+      "flag": "https://imgs.ysscores.com/teams/128/5011690288819.png"
+    },
+    "team2": {
+      "name": "أوجسبورغ",
+      "flag": "https://imgs.ysscores.com/teams/128/7221690288817.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس إيطاليا x",
+    "title": "كومو × كريمونيسي",
+    "time": "2026-12-02T22:00:00",
+    "team1": {
+      "name": "كومو",
+      "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png"
+    },
+    "team2": {
+      "name": "كريمونيسي",
+      "flag": "https://imgs.ysscores.com/teams/128/5011690370508.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "بورنموث × برايتون",
+    "time": "2026-12-02T22:15:00",
+    "team1": {
+      "name": "بورنموث",
+      "flag": "https://imgs.ysscores.com/teams/128/7651690118769.png"
+    },
+    "team2": {
+      "name": "برايتون",
+      "flag": "https://imgs.ysscores.com/teams/128/2271696710594.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "أستون فيلا × إيفرتون",
+    "time": "2026-12-02T22:15:00",
+    "team1": {
+      "name": "أستون فيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/9921723414870.png"
+    },
+    "team2": {
+      "name": "إيفرتون",
+      "flag": "https://imgs.ysscores.com/teams/128/8461690118694.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "برينتفورد × أرسنال",
+    "time": "2026-12-02T22:15:00",
+    "team1": {
+      "name": "برينتفورد",
+      "flag": "https://imgs.ysscores.com/teams/128/4791690118957.png"
+    },
+    "team2": {
+      "name": "أرسنال",
+      "flag": "https://imgs.ysscores.com/teams/128/1701690118820.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي x",
+    "title": "نيوكاسل × مان يونايتد",
+    "time": "2026-12-02T22:15:00",
+    "team1": {
+      "name": "نيوكاسل",
+      "flag": "https://imgs.ysscores.com/teams/128/3721690119405.png"
+    },
+    "team2": {
+      "name": "مان يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4871690119302.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني x",
+    "title": "برشلونة × أتلتيكو مدريد",
+    "time": "2026-12-02T22:30:00",
+    "team1": {
+      "name": "برشلونة",
+      "flag": "https://imgs.ysscores.com/teams/128/9541690196746.png"
+    },
+    "team2": {
+      "name": "أتلتيكو مدريد",
+      "flag": "https://imgs.ysscores.com/teams/128/1431719588699.png"
     },
     "extra": false,
     "channels": []
