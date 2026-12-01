@@ -18343,7 +18343,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/4201690288818.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:adsp1"
+      }
+    ]
   },
   {
     "league": "كأس ألمانيا x",
