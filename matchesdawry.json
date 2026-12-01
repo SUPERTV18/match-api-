@@ -18137,7 +18137,7 @@
     "channels": []
   },
   {
-    "league": "كأس عاصمة مصر x",
+    "league": "كأس عاصمة مصر",
     "title": "الجونة × الشرقية إنبي",
     "time": "2026-12-02T17:00:00",
     "team1": {
@@ -18149,7 +18149,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport Plus",
+        "url": "go:ONTime3"
+      }
+    ]
   },
   {
     "league": "كأس عاصمة مصر x",
