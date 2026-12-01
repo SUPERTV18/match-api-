@@ -17907,7 +17907,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/3791690288817.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:adsp2"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي",
