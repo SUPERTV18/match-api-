@@ -18177,7 +18177,7 @@
     ]
   },
   {
-    "league": "كأس ألمانيا x",
+    "league": "كأس ألمانيا",
     "title": "باير ليفركوزن × لايبزيج",
     "time": "2026-12-02T19:00:00",
     "team1": {
@@ -18189,7 +18189,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:adsp1"
+      },
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      }
+    ]
   },
   {
     "league": "كأس ألمانيا x",
