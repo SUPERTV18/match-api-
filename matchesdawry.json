@@ -17971,7 +17971,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/1891690283004.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC Action",
+        "url": "go:mbcaction"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      },
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2 x",
