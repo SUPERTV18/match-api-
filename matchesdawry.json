@@ -18157,7 +18157,7 @@
     ]
   },
   {
-    "league": "كأس عاصمة مصر x",
+    "league": "كأس عاصمة مصر",
     "title": "سيراميكا × غزل المحلة",
     "time": "2026-12-02T17:00:00",
     "team1": {
@@ -18169,7 +18169,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/9801725831886.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   },
   {
     "league": "كأس ألمانيا x",
