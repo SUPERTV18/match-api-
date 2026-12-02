@@ -18746,6 +18746,21 @@
     ]
   },
   {
+    "league": "دوري روشن السعودي",
+    "title": "الهلال × الدرعية",
+    "time": "2026-12-03T19:30:00",
+    "team1": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "team2": {
+      "name": "الدرعية",
+      "flag": "https://imgs.ysscores.com/teams/128/17835195657588.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "كأس عاصمة مصر",
     "title": "طلائع الجيش × الإتحاد",
     "time": "2026-12-03T20:00:00",
@@ -18764,5 +18779,35 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "توتنهام × فولهام",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "توتنهام",
+      "flag": "https://imgs.ysscores.com/teams/128/2501692467226.png"
+    },
+    "team2": {
+      "name": "فولهام",
+      "flag": "https://imgs.ysscores.com/teams/128/4711690118927.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس إيطاليا",
+    "title": "يوفنتوس × ساسولو",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "يوفنتوس",
+      "flag": "https://imgs.ysscores.com/teams/128/9331690283003.png"
+    },
+    "team2": {
+      "name": "ساسولو",
+      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
