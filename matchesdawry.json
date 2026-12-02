@@ -18726,7 +18726,7 @@
     "channels": []
   },
   {
-    "league": "كأس عاصمة مصر x",
+    "league": "كأس عاصمة مصر",
     "title": "بترول أسيوط × المقاولون العرب",
     "time": "2026-12-03T17:00:00",
     "team1": {
@@ -18738,7 +18738,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   },
   {
     "league": "كأس عاصمة مصر x",
