@@ -18758,7 +18758,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/17835195657588.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:server9"
+      },
+      {
+        "name": "MULTI HDR",
+        "url": "go:Thman1LOW"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman1HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman1SD"
+      },
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      }
+    ]
   },
   {
     "league": "كأس عاصمة مصر",
