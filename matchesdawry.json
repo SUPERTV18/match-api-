@@ -18726,6 +18726,66 @@
     "channels": []
   },
   {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "إيطاليا × بلجيكا",
+    "time": "2026-12-03T15:00:00",
+    "team1": {
+      "name": "إيطاليا",
+      "flag": "https://imgs.ysscores.com/teams/128/4141763081186.png"
+    },
+    "team2": {
+      "name": "بلجيكا",
+      "flag": "https://imgs.ysscores.com/teams/128/6271763069075.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "كرواتيا × الأرجنتين",
+    "time": "2026-12-03T16:00:00",
+    "team1": {
+      "name": "كرواتيا",
+      "flag": "https://imgs.ysscores.com/teams/128/7661763071283.png"
+    },
+    "team2": {
+      "name": "الأرجنتين",
+      "flag": "https://imgs.ysscores.com/teams/128/5861694177479.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي x",
+    "title": "الشباب × الاتفاق",
+    "time": "2026-12-03T16:40:00",
+    "team1": {
+      "name": "الشباب",
+      "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png"
+    },
+    "team2": {
+      "name": "الاتفاق",
+      "flag": "https://imgs.ysscores.com/teams/128/1151690298845.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي x",
+    "title": "التعاون × أبها",
+    "time": "2026-12-03T16:45:00",
+    "team1": {
+      "name": "التعاون",
+      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
+    },
+    "team2": {
+      "name": "أبها",
+      "flag": "https://imgs.ysscores.com/teams/128/9091690299913.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "كأس عاصمة مصر",
     "title": "بترول أسيوط × المقاولون العرب",
     "time": "2026-12-03T17:00:00",
@@ -18744,6 +18804,36 @@
         "url": "go:ONTime2"
       }
     ]
+  },
+  {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "البرازيل × المغرب",
+    "time": "2026-12-03T17:00:00",
+    "team1": {
+      "name": "البرازيل",
+      "flag": "https://imgs.ysscores.com/teams/128/4331763069849.png"
+    },
+    "team2": {
+      "name": "المغرب",
+      "flag": "https://imgs.ysscores.com/teams/128/6291763083538.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "إسبانيا × أيرلندا",
+    "time": "2026-12-03T18:00:00",
+    "team1": {
+      "name": "إسبانيا",
+      "flag": "https://imgs.ysscores.com/teams/128/6231763087210.png"
+    },
+    "team2": {
+      "name": "أيرلندا",
+      "flag": "https://imgs.ysscores.com/teams/128/7511763081085.png"
+    },
+    "extra": false,
+    "channels": []
   },
   {
     "league": "دوري روشن السعودي",
@@ -18800,6 +18890,36 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "أتلتيكو باسو × إشبيلية",
+    "time": "2026-12-03T20:00:00",
+    "team1": {
+      "name": "أتلتيكو باسو",
+      "flag": "https://imgs.ysscores.com/teams/128/3741728752815.png"
+    },
+    "team2": {
+      "name": "إشبيلية",
+      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "ريال أفيلا × خيتافي",
+    "time": "2026-12-03T20:00:00",
+    "team1": {
+      "name": "ريال أفيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/8261728754146.png"
+    },
+    "team2": {
+      "name": "خيتافي",
+      "flag": "https://imgs.ysscores.com/teams/128/3451691957863.png"
+    },
+    "extra": false,
+    "channels": []
   },
   {
     "league": "الدوري الانجليزي",
@@ -18868,5 +18988,65 @@
         "url": "go:ALWAN3"
       }
     ]
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "أموريبييتا × أوساسونا",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "أموريبييتا",
+      "flag": "https://imgs.ysscores.com/teams/128/2171701642501.png"
+    },
+    "team2": {
+      "name": "أوساسونا",
+      "flag": "https://imgs.ysscores.com/teams/128/7961690196745.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "كوريا × ملقا",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "كوريا",
+      "flag": "https://imgs.ysscores.com/teams/128/2131728754094.png"
+    },
+    "team2": {
+      "name": "ملقا",
+      "flag": "https://imgs.ysscores.com/teams/128/1171690458315.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "ريال خايين × فالنسيا",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "ريال خايين",
+      "flag": "https://imgs.ysscores.com/teams/128/421690370507.png"
+    },
+    "team2": {
+      "name": "فالنسيا",
+      "flag": "https://imgs.ysscores.com/teams/128/7881690196747.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا x",
+    "title": "ريال سرقسطة × بورغوس",
+    "time": "2026-12-03T22:00:00",
+    "team1": {
+      "name": "ريال سرقسطة",
+      "flag": "https://imgs.ysscores.com/teams/128/5661698830634.png"
+    },
+    "team2": {
+      "name": "بورغوس",
+      "flag": "https://imgs.ysscores.com/teams/128/5301698830825.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
