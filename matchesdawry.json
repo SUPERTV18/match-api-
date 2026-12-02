@@ -18746,7 +18746,7 @@
     ]
   },
   {
-    "league": "كأس عاصمة مصر x",
+    "league": "كأس عاصمة مصر",
     "title": "طلائع الجيش × الإتحاد",
     "time": "2026-12-03T20:00:00",
     "team1": {
@@ -18758,6 +18758,11 @@
       "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      }
+    ]
   }
 ]
