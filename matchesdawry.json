@@ -19324,7 +19324,7 @@
     ]
   },
   {
-    "league": "الدوري الالماني x",
+    "league": "الدوري الالماني",
     "title": "بايرن ميونخ × بادربورن",
     "time": "2026-12-04T21:30:00",
     "team1": {
@@ -19336,7 +19336,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/3911690370525.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "كأس الاتحاد الإنجليزي x",
