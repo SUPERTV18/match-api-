@@ -19125,19 +19125,40 @@
     "channels": []
   },
   {
-    "league": "دوري روشن السعودي x",
+    "league": "دوري روشن السعودي",
     "title": "الأهلي × الفيصلي",
     "time": "2026-12-04T17:15:00",
     "team1": {
-      "name": "الأهلي",
-      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
+      "name": "الاهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
     },
     "team2": {
       "name": "الفيصلي",
       "flag": "https://imgs.ysscores.com/teams/128/17889795135313.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:server10"
+      },
+      {
+        "name": "MULTI HDR",
+        "url": "go:Thman2LOW"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman2HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman2SD"
+      },
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      }
+    ]
   },
   {
     "league": "كأس الكونفيدرالية x",
