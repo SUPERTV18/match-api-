@@ -19450,7 +19450,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاسباني x",
+    "league": "الدوري الاسباني",
     "title": "ألافيس × إسبانيول",
     "time": "2026-12-04T22:00:00",
     "team1": {
@@ -19462,7 +19462,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/4481690370529.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 3",
+        "url": "go:supertv3"
+      },
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein3hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein3hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein3sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein3low"
+      }
+    ]
   },
   {
     "league": "الدوري البرتغالي الممتاز x",
