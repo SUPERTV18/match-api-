@@ -19206,7 +19206,7 @@
     "channels": []
   },
   {
-    "league": "دوري روشن السعودي x",
+    "league": "دوري روشن السعودي",
     "title": "النصر × القادسية",
     "time": "2026-12-04T19:30:00",
     "team1": {
@@ -19218,7 +19218,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:server9"
+      },
+      {
+        "name": "MULTI HDR",
+        "url": "go:Thman1LOW"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman1HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman1SD"
+      },
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      }
+    ]
   },
   {
     "league": "دوري ابطال افريقيا x",
