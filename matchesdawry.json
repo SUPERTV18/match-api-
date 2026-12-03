@@ -19208,7 +19208,7 @@
     "channels": []
   },
   {
-    "league": "الدوري التركي x",
+    "league": "الدوري التركي",
     "title": "غلطة سراي × ريزه سبور",
     "time": "2026-12-04T19:00:00",
     "team1": {
@@ -19220,7 +19220,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/5931690127362.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 1",
+        "url": "go:supertv1"
+      },
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein1hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein1hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein1sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein1low"
+      }
+    ]
   },
   {
     "league": "دوري روشن السعودي",
