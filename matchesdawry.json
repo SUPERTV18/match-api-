@@ -19363,7 +19363,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الفرنسي x",
+    "league": "الدوري الفرنسي",
     "title": "تولوز × باريس",
     "time": "2026-12-04T21:45:00",
     "team1": {
@@ -19375,7 +19375,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/4461690287785.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 1",
+        "url": "go:supertv1"
+      },
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein1hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein1hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein1sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein1low"
+      }
+    ]
   },
   {
     "league": "الدوري الايطالي x",
