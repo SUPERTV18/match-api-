@@ -19704,7 +19704,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/6421692794445.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      }
+    ]
   },
   {
     "league": "دوري ابطال افريقيا",
