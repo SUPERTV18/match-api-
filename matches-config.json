@@ -3715,6 +3715,34 @@
     {
       "name": "ريد أروز",
       "flag": "https://imgs.ysscores.com/teams/128/17927788083961.png"
+    },
+    {
+      "name": "الاهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9591694714907.png"
+      ]
+    },
+    {
+      "name": "الفتح",
+      "flag": "https://imgs.ysscores.com/teams/128/4171690300306.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4171690300306.png"
+      ]
+    },
+    {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/17744533642983.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17744533642983.png"
+      ]
+    },
+    {
+      "name": "الفيصلي",
+      "flag": "https://imgs.ysscores.com/teams/128/5731692998559.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5731692998559.png"
+      ]
     }
   ],
   "leagueMap": {
