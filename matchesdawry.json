@@ -19507,5 +19507,170 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "الحسين × السيب",
+    "time": "2026-12-08T18:00:00",
+    "team1": {
+      "name": "الحسين",
+      "flag": "https://imgs.ysscores.com/teams/128/7671753043995.png"
+    },
+    "team2": {
+      "name": "السيب",
+      "flag": "https://imgs.ysscores.com/teams/128/5401691931087.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "الشرطة × ايست بنغال",
+    "time": "2026-12-08T18:00:00",
+    "team1": {
+      "name": "الشرطة",
+      "flag": "https://imgs.ysscores.com/teams/128/8281729976264.png"
+    },
+    "team2": {
+      "name": "ايست بنغال",
+      "flag": "https://imgs.ysscores.com/teams/128/1791730226218.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "فياريال × صباح",
+    "time": "2026-12-08T19:45:00",
+    "team1": {
+      "name": "فياريال",
+      "flag": "https://imgs.ysscores.com/teams/128/7121690196747.png"
+    },
+    "team2": {
+      "name": "صباح",
+      "flag": "https://imgs.ysscores.com/teams/128/17888728154718.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "فيكينغ × فاينورد",
+    "time": "2026-12-08T19:45:00",
+    "team1": {
+      "name": "فيكينغ",
+      "flag": "https://imgs.ysscores.com/teams/128/2981690370526.png"
+    },
+    "team2": {
+      "name": "فاينورد",
+      "flag": "https://imgs.ysscores.com/teams/128/9951690455713.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "بايرن ميونخ × سلافيا براغ",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "بايرن ميونخ",
+      "flag": "https://imgs.ysscores.com/teams/128/2351690288818.png"
+    },
+    "team2": {
+      "name": "سلافيا براغ",
+      "flag": "https://imgs.ysscores.com/teams/128/9621690370507.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "برشلونة × مان سيتي",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "برشلونة",
+      "flag": "https://imgs.ysscores.com/teams/128/9541690196746.png"
+    },
+    "team2": {
+      "name": "مان سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "روما × سبورتينغ لشبونة",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "روما",
+      "flag": "https://imgs.ysscores.com/teams/128/17722024059541.png"
+    },
+    "team2": {
+      "name": "سبورتينغ لشبونة",
+      "flag": "https://imgs.ysscores.com/teams/128/17829367926898.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "أستون فيلا × باريس",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "أستون فيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/9921723414870.png"
+    },
+    "team2": {
+      "name": "باريس",
+      "flag": "https://imgs.ysscores.com/teams/128/4461690287785.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "مان يونايتد × لايبزيج",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "مان يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4871690119302.png"
+    },
+    "team2": {
+      "name": "لايبزيج",
+      "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "نابولي × كلوب بروج",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "نابولي",
+      "flag": "https://imgs.ysscores.com/teams/128/9521720636634.png"
+    },
+    "team2": {
+      "name": "كلوب بروج",
+      "flag": "https://imgs.ysscores.com/teams/128/121690370520.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "أيك أثينا × غلطة سراي",
+    "time": "2026-12-08T22:00:00",
+    "team1": {
+      "name": "أيك أثينا",
+      "flag": "https://imgs.ysscores.com/teams/128/6901694359099.png"
+    },
+    "team2": {
+      "name": "غلطة سراي",
+      "flag": "https://imgs.ysscores.com/teams/128/2081756067376.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
