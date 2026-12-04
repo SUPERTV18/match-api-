@@ -20092,6 +20092,18 @@
       {
         "name": "ALWAN 5",
         "url": "go:ALWAN5"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein9hd"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein9sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein9low"
       }
     ]
   },
