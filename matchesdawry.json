@@ -21227,5 +21227,230 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "أركاداغ × الجزيرة",
+    "time": "2026-12-09T15:45:00",
+    "team1": {
+      "name": "أركاداغ",
+      "flag": "https://imgs.ysscores.com/teams/128/6171755465897.png"
+    },
+    "team2": {
+      "name": "الجزيرة",
+      "flag": "https://imgs.ysscores.com/teams/128/4171716154082.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "كل كوهار رجان × المحرق",
+    "time": "2026-12-09T15:45:00",
+    "team1": {
+      "name": "كل كوهار رجان",
+      "flag": "https://imgs.ysscores.com/teams/128/1991723737999.png"
+    },
+    "team2": {
+      "name": "المحرق",
+      "flag": "https://imgs.ysscores.com/teams/128/6451692196949.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "الخالدية × الكويت",
+    "time": "2026-12-09T18:00:00",
+    "team1": {
+      "name": "الخالدية",
+      "flag": "https://imgs.ysscores.com/teams/128/111729346393.png"
+    },
+    "team2": {
+      "name": "الكويت",
+      "flag": "https://imgs.ysscores.com/teams/128/7471694354180.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "الوحدة × ناساف",
+    "time": "2026-12-09T18:00:00",
+    "team1": {
+      "name": "الوحدة",
+      "flag": "https://imgs.ysscores.com/teams/128/8811690300661.png"
+    },
+    "team2": {
+      "name": "ناساف",
+      "flag": "https://imgs.ysscores.com/teams/128/6681707924337.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "النهضة × الفيصلي",
+    "time": "2026-12-09T18:00:00",
+    "team1": {
+      "name": "النهضة",
+      "flag": "https://imgs.ysscores.com/teams/128/4141691930732.png"
+    },
+    "team2": {
+      "name": "الفيصلي",
+      "flag": "https://imgs.ysscores.com/teams/128/17889795135313.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا 2 x",
+    "title": "الريان × التعاون",
+    "time": "2026-12-09T18:00:00",
+    "team1": {
+      "name": "الريان",
+      "flag": "https://imgs.ysscores.com/teams/128/8521718101575.png"
+    },
+    "team2": {
+      "name": "التعاون",
+      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "ريال بيتيس × كومو",
+    "time": "2026-12-09T19:45:00",
+    "team1": {
+      "name": "ريال بيتيس",
+      "flag": "https://imgs.ysscores.com/teams/128/17645945054618.png"
+    },
+    "team2": {
+      "name": "كومو",
+      "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "براتيسلافا × شاختار دونيتسك",
+    "time": "2026-12-09T19:45:00",
+    "team1": {
+      "name": "براتيسلافا",
+      "flag": "https://imgs.ysscores.com/teams/128/9611690821406.png"
+    },
+    "team2": {
+      "name": "شاختار دونيتسك",
+      "flag": "https://imgs.ysscores.com/teams/128/6191751838320.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "ليفربول × بورتو",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "ليفربول",
+      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png"
+    },
+    "team2": {
+      "name": "بورتو",
+      "flag": "https://imgs.ysscores.com/teams/128/4801690385949.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "أرسنال × ريال مدريد",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "أرسنال",
+      "flag": "https://imgs.ysscores.com/teams/128/1701690118820.png"
+    },
+    "team2": {
+      "name": "ريال مدريد",
+      "flag": "https://imgs.ysscores.com/teams/128/1871690196746.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "دورتموند × إنتر ميلان",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "دورتموند",
+      "flag": "https://imgs.ysscores.com/teams/128/4201690288818.png"
+    },
+    "team2": {
+      "name": "إنتر ميلان",
+      "flag": "https://imgs.ysscores.com/teams/128/3101690283003.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "آيندهوفن × أتلتيكو مدريد",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "آيندهوفن",
+      "flag": "https://imgs.ysscores.com/teams/128/3391690378187.png"
+    },
+    "team2": {
+      "name": "أتلتيكو مدريد",
+      "flag": "https://imgs.ysscores.com/teams/128/1431719588699.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "شتوتجارت × ليل",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "شتوتجارت",
+      "flag": "https://imgs.ysscores.com/teams/128/8731690288819.png"
+    },
+    "team2": {
+      "name": "ليل",
+      "flag": "https://imgs.ysscores.com/teams/128/381690287334.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "لاسك × فنربخشة",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "لاسك",
+      "flag": "https://imgs.ysscores.com/teams/128/5301690370548.png"
+    },
+    "team2": {
+      "name": "فنربخشة",
+      "flag": "https://imgs.ysscores.com/teams/128/681690127723.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اوروبا x",
+    "title": "لانس × بودو/غليمت",
+    "time": "2026-12-09T22:00:00",
+    "team1": {
+      "name": "لانس",
+      "flag": "https://imgs.ysscores.com/teams/128/1281690287063.png"
+    },
+    "team2": {
+      "name": "بودو/غليمت",
+      "flag": "https://imgs.ysscores.com/teams/128/8781690370522.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
