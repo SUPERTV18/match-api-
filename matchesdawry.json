@@ -20712,7 +20712,7 @@
     "channels": []
   },
   {
-    "league": "كأس الكونفيدرالية x",
+    "league": "كأس الكونفيدرالية",
     "title": "بلاك بولز × اتحاد العاصمة",
     "time": "2026-12-06T15:00:00",
     "team1": {
@@ -20724,7 +20724,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/17945970324353.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 2",
+        "url": "go:supertv2"
+      },
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein2hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein2hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein2sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein2low"
+      }
+    ]
   },
   {
     "league": "الدوري الفرنسي x",
