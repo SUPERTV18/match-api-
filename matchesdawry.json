@@ -21248,7 +21248,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الفرنسي x",
+    "league": "الدوري الفرنسي",
     "title": "مارسيليا × نيس",
     "time": "2026-12-06T21:45:00",
     "team1": {
@@ -21260,7 +21260,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/7361690287672.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "SUPER TV 3",
+        "url": "go:supertv3"
+      },
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein3hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein3hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein3sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein3low"
+      }
+    ]
   },
   {
     "league": "الدوري الايطالي",
