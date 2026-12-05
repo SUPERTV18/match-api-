@@ -20889,7 +20889,7 @@
     "channels": []
   },
   {
-    "league": "الدوري التركي x",
+    "league": "الدوري التركي",
     "title": "طرابزون سبور × تشوروم",
     "time": "2026-12-06T18:00:00",
     "team1": {
@@ -20901,7 +20901,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/17887103739717.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "FHD",
+        "url": "go:Bein6hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein6hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein6sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein6low"
+      }
+    ]
   },
   {
     "league": "كأس الكونفيدرالية x",
