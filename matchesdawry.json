@@ -20955,7 +20955,7 @@
     ]
   },
   {
-    "league": "كأس الكونفيدرالية x",
+    "league": "كأس الكونفيدرالية",
     "title": "ريال باماكو × الصفاقسي",
     "time": "2026-12-06T18:00:00",
     "team1": {
@@ -20967,7 +20967,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/6131692796238.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 6",
+        "url": "go:ALWAN6"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein8hd"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein8sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein8low"
+      }
+    ]
   },
   {
     "league": "كأس الكونفيدرالية x",
