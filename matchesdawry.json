@@ -20725,7 +20725,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الايطالي x",
+    "league": "الدوري الايطالي",
     "title": "لاتسيو × أتالانتا",
     "time": "2026-12-06T16:00:00",
     "team1": {
@@ -20737,7 +20737,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/17795813126107.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:Premfhd1"
+      },
+      {
+        "name": "HD",
+        "url": "go:Premhd1"
+      },
+      {
+        "name": "SHASHA",
+        "url": "go:SHASHA2"
+      },
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي x",
