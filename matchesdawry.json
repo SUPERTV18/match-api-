@@ -20749,7 +20749,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الالماني x",
+    "league": "الدوري الالماني",
     "title": "شالكه × دورتموند",
     "time": "2026-12-06T16:30:00",
     "team1": {
@@ -20761,7 +20761,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/4201690288818.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "الدوري الاسباني",
