@@ -21082,7 +21082,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال افريقيا x",
+    "league": "دوري ابطال افريقيا",
     "title": "حوريا × بيراميدز",
     "time": "2026-12-06T18:00:00",
     "team1": {
@@ -21094,7 +21094,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein7hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein7hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein7sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein7low"
+      }
+    ]
   },
   {
     "league": "الدوري الفرنسي x",
