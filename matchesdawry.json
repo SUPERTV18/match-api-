@@ -21421,6 +21421,141 @@
     "channels": []
   },
   {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "باختاكور × تراكتور",
+    "time": "2026-12-07T15:45:00",
+    "team1": {
+      "name": "باختاكور",
+      "flag": "https://imgs.ysscores.com/teams/128/8861693169409.png"
+    },
+    "team2": {
+      "name": "تراكتور",
+      "flag": "https://imgs.ysscores.com/teams/128/5391722862680.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "القادسية × الشمال",
+    "time": "2026-12-07T18:00:00",
+    "team1": {
+      "name": "القادسية",
+      "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png"
+    },
+    "team2": {
+      "name": "الشمال",
+      "flag": "https://imgs.ysscores.com/teams/128/2961722879498.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "الوصل × الاتحاد",
+    "time": "2026-12-07T18:00:00",
+    "team1": {
+      "name": "الوصل",
+      "flag": "https://imgs.ysscores.com/teams/128/5291690300472.png"
+    },
+    "team2": {
+      "name": "الاتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "فينيسا × ساسولو",
+    "time": "2026-12-07T19:30:00",
+    "team1": {
+      "name": "فينيسا",
+      "flag": "https://imgs.ysscores.com/teams/128/771690370510.png"
+    },
+    "team2": {
+      "name": "ساسولو",
+      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "استقلال طهران × نيفتشي",
+    "time": "2026-12-07T20:15:00",
+    "team1": {
+      "name": "استقلال طهران",
+      "flag": "https://imgs.ysscores.com/teams/128/4531723738539.png"
+    },
+    "team2": {
+      "name": "نيفتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/17935444999079.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "الهلال × العين",
+    "time": "2026-12-07T20:15:00",
+    "team1": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "team2": {
+      "name": "العين",
+      "flag": "https://imgs.ysscores.com/teams/128/4661724620117.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "السد × القوة الجوية",
+    "time": "2026-12-07T20:15:00",
+    "team1": {
+      "name": "السد",
+      "flag": "https://imgs.ysscores.com/teams/128/6901727693223.png"
+    },
+    "team2": {
+      "name": "القوة الجوية",
+      "flag": "https://imgs.ysscores.com/teams/128/4301729966980.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "فيورنتينا × كالياري",
+    "time": "2026-12-07T21:45:00",
+    "team1": {
+      "name": "فيورنتينا",
+      "flag": "https://imgs.ysscores.com/teams/128/1231690283002.png"
+    },
+    "team2": {
+      "name": "كالياري",
+      "flag": "https://imgs.ysscores.com/teams/128/7311690283001.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "إشبيلية × ملقا",
+    "time": "2026-12-07T22:00:00",
+    "team1": {
+      "name": "إشبيلية",
+      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png"
+    },
+    "team2": {
+      "name": "ملقا",
+      "flag": "https://imgs.ysscores.com/teams/128/1171690458315.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "دوري ابطال اسيا 2 x",
     "title": "الحسين × السيب",
     "time": "2026-12-08T18:00:00",
