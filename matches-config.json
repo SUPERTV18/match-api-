@@ -242,11 +242,23 @@
     },
     {
       "name": "باختاكور",
-      "flag": "https://imgs.ysscores.com/teams/128/8861693169409.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8861693169409.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8861693169409.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "القادسية",
-      "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6611724280721.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "النصر",
@@ -262,7 +274,13 @@
     },
     {
       "name": "استقلال طهران",
-      "flag": "https://imgs.ysscores.com/teams/128/4531723738539.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4531723738539.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4531723738539.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "باريس سان جيرمان",
@@ -302,11 +320,23 @@
     },
     {
       "name": "الهلال",
-      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8761690298716.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "الوصل",
-      "flag": "https://imgs.ysscores.com/teams/128/5291690300472.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5291690300472.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5291690300472.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "بورتو",
@@ -318,7 +348,13 @@
     },
     {
       "name": "الاتحاد",
-      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2231690298782.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "كريستال بالاس",
@@ -640,19 +676,43 @@
     },
     {
       "name": "العين",
-      "flag": "https://imgs.ysscores.com/teams/128/4661724620117.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4661724620117.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4661724620117.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "تراكتور",
-      "flag": "https://imgs.ysscores.com/teams/128/5391722862680.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5391722862680.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5391722862680.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "القوة الجوية",
-      "flag": "https://imgs.ysscores.com/teams/128/4301729966980.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4301729966980.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4301729966980.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "السد",
-      "flag": "https://imgs.ysscores.com/teams/128/6901727693223.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6901727693223.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6901727693223.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "شباب الأهلي",
@@ -660,7 +720,13 @@
     },
     {
       "name": "الشمال",
-      "flag": "https://imgs.ysscores.com/teams/128/2961722879498.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2961722879498.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2961722879498.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "الشرطة",
@@ -752,7 +818,13 @@
     },
     {
       "name": "فيورنتينا",
-      "flag": "https://imgs.ysscores.com/teams/128/1231690283002.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1231690283002.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1231690283002.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "ابها",
@@ -836,7 +908,13 @@
     },
     {
       "name": "ساسولو",
-      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png"
+      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/731690283001.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "الهند",
@@ -1628,11 +1706,23 @@
     },
     {
       "name": "فينيسا",
-      "flag": "https://imgs.ysscores.com/teams/128/771690370510.png"
+      "flag": "https://imgs.ysscores.com/teams/128/771690370510.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/771690370510.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "إشبيلية",
-      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6931690196743.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "ألافيس",
@@ -1702,7 +1792,13 @@
     },
     {
       "name": "ملقا",
-      "flag": "https://imgs.ysscores.com/teams/128/1171690458315.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1171690458315.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1171690458315.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "راسينغ",
@@ -1778,7 +1874,13 @@
     },
     {
       "name": "كالياري",
-      "flag": "https://imgs.ysscores.com/teams/128/7311690283001.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7311690283001.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7311690283001.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "فروزينوني",
@@ -4174,6 +4276,16 @@
       ],
       "lg": [
         "الدوري البرتغالي الممتاز"
+      ]
+    },
+    {
+      "name": "نيفتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/17935444999079.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17935444999079.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
       ]
     }
   ],
