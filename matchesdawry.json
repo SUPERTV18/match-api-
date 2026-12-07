@@ -21805,7 +21805,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/3751731169729.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport Plus",
+        "url": "go:ONTime3"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2",
