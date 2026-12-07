@@ -270,7 +270,13 @@
     },
     {
       "name": "الغرافة",
-      "flag": "https://imgs.ysscores.com/teams/128/3761719156653.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3761719156653.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3761719156653.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "استقلال طهران",
@@ -716,7 +722,13 @@
     },
     {
       "name": "شباب الأهلي",
-      "flag": "https://imgs.ysscores.com/teams/128/5261690300570.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5261690300570.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5261690300570.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
     },
     {
       "name": "الشمال",
@@ -774,7 +786,13 @@
     },
     {
       "name": "المقاولون العرب",
-      "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2721694082551.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "فينيسيا",
@@ -810,7 +828,13 @@
     },
     {
       "name": "وادي دجلة",
-      "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2161728755640.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "الخلود",
@@ -1252,7 +1276,13 @@
     },
     {
       "name": "سيراميكا",
-      "flag": "https://imgs.ysscores.com/teams/128/631694081965.png"
+      "flag": "https://imgs.ysscores.com/teams/128/631694081965.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/631694081965.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "شاختار دونيتسك",
@@ -1260,7 +1290,13 @@
     },
     {
       "name": "الشرقية إنبي",
-      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17874779322765.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "بترول أسيوط",
@@ -1322,7 +1358,13 @@
     },
     {
       "name": "طلائع الجيش",
-      "flag": "https://imgs.ysscores.com/teams/128/5871731000840.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5871731000840.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5871731000840.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "الخالدية",
@@ -1386,11 +1428,23 @@
     },
     {
       "name": "الجونة",
-      "flag": "https://imgs.ysscores.com/teams/128/3751731169729.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3751731169729.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3751731169729.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "البنك الأهلي",
-      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7591694081941.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "بورفؤاد",
@@ -1528,7 +1582,13 @@
     },
     {
       "name": "الإتحاد",
-      "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3771694082184.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "فيكينغ",
@@ -4283,6 +4343,26 @@
       "flag": "https://imgs.ysscores.com/teams/128/17935444999079.png",
       "src": [
         "https://imgs.ysscores.com/teams/128/17935444999079.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
+    },
+    {
+      "name": "النصر",
+      "flag": "https://imgs.ysscores.com/teams/128/17936673963456.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17936673963456.png"
+      ],
+      "lg": [
+        "دوري ابطال اسيا للنخبة"
+      ]
+    },
+    {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9091751485160.png"
       ],
       "lg": [
         "دوري ابطال اسيا للنخبة"
