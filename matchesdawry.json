@@ -22597,6 +22597,21 @@
     ]
   },
   {
+    "league": "كأس القارات للأندية x",
+    "title": "بالميراس × تولكا",
+    "time": "2026-12-09T19:00:00",
+    "team1": {
+      "name": "بالميراس",
+      "flag": "https://imgs.ysscores.com/teams/128/7971691418711.png"
+    },
+    "team2": {
+      "name": "تولكا",
+      "flag": "https://imgs.ysscores.com/teams/128/6661718133451.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "دوري ابطال اوروبا",
     "title": "ريال بيتيس × كومو",
     "time": "2026-12-09T19:45:00",
@@ -22707,6 +22722,21 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "الدوري الاسباني x",
+    "title": "رايو فاليكانو × أتلتيك بلباو",
+    "time": "2026-12-09T21:00:00",
+    "team1": {
+      "name": "رايو فاليكانو",
+      "flag": "https://imgs.ysscores.com/teams/128/1511690196745.png"
+    },
+    "team2": {
+      "name": "أتلتيك بلباو",
+      "flag": "https://imgs.ysscores.com/teams/128/1061690197944.png"
+    },
+    "extra": false,
+    "channels": []
   },
   {
     "league": "دوري ابطال اوروبا",
