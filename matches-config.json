@@ -102,6 +102,10 @@
           "url": "go:TOD12"
         },
         {
+          "name": "4K",
+          "url": "go:Bein2sd2"
+        },
+        {
           "name": "FHD",
           "url": "go:Bein2hd"
         },
