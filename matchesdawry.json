@@ -22426,7 +22426,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اسيا 2 x",
+    "league": "دوري ابطال اسيا 2",
     "title": "الوحدة × ناساف",
     "time": "2026-12-09T18:00:00",
     "team1": {
@@ -22438,7 +22438,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/6681707924337.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein7hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein7hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein7sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein7low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2",
