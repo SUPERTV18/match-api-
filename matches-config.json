@@ -2558,7 +2558,13 @@
     },
     {
       "name": "رايو فاليكانو",
-      "flag": "https://imgs.ysscores.com/teams/128/1511690196745.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1511690196745.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1511690196745.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "الأخدود",
@@ -3708,7 +3714,13 @@
     },
     {
       "name": "بالميراس",
-      "flag": "https://imgs.ysscores.com/teams/128/7971691418711.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7971691418711.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7971691418711.png"
+      ],
+      "lg": [
+        "كأس القارات للأندية"
+      ]
     },
     {
       "name": "فلامينغو",
@@ -4394,6 +4406,16 @@
       ],
       "lg": [
         "دوري ابطال اسيا للنخبة"
+      ]
+    },
+    {
+      "name": "تولكا",
+      "flag": "https://imgs.ysscores.com/teams/128/6661718133451.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6661718133451.png"
+      ],
+      "lg": [
+        "كأس القارات للأندية"
       ]
     }
   ],
