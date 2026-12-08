@@ -22471,7 +22471,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اوروبا x",
+    "league": "دوري ابطال اوروبا",
     "title": "ريال بيتيس × كومو",
     "time": "2026-12-09T19:45:00",
     "team1": {
@@ -22483,7 +22483,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein4hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein4hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein4sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein4low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
