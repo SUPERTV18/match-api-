@@ -22119,6 +22119,10 @@
         "url": "go:ALWAN3"
       },
       {
+        "name": "SOLO 4",
+        "url": "go:SOLO1"
+      },
+      {
         "name": "FHD",
         "url": "go:Bein5hd"
       },
@@ -22133,10 +22137,6 @@
       {
         "name": "LOW",
         "url": "go:Bein5low"
-      },
-      {
-        "name": "SOLO 4",
-        "url": "go:SOLO1"
       }
     ]
   },
