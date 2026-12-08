@@ -22669,6 +22669,36 @@
     ]
   },
   {
+    "league": "الدوري المصري",
+    "title": "مودرن سبورت × القناة",
+    "time": "2026-12-09T20:00:00",
+    "team1": {
+      "name": "مودرن سبورت",
+      "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
+    },
+    "team2": {
+      "name": "القناة",
+      "flag": "https://imgs.ysscores.com/teams/128/5821715097236.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الزمالك × المصري",
+    "time": "2026-12-09T20:00:00",
+    "team1": {
+      "name": "الزمالك",
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+    },
+    "team2": {
+      "name": "المصري",
+      "flag": "https://imgs.ysscores.com/teams/128/1521694644423.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "دوري ابطال اوروبا",
     "title": "ليفربول × بورتو",
     "time": "2026-12-09T22:00:00",
