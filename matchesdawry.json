@@ -22456,7 +22456,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اسيا 2 x",
+    "league": "دوري ابطال اسيا 2",
     "title": "الريان × التعاون",
     "time": "2026-12-09T18:00:00",
     "team1": {
@@ -22468,7 +22468,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "4K",
+        "url": "go:server3"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein3hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein3hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein3sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein3low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
