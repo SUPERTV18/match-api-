@@ -22576,7 +22576,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اوروبا x",
+    "league": "دوري ابطال اوروبا",
     "title": "لاسك × فنربخشة",
     "time": "2026-12-09T22:00:00",
     "team1": {
@@ -22588,7 +22588,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/681690127723.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 6",
+        "url": "go:ALWAN6"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein7hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein7hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein7sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein7low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
