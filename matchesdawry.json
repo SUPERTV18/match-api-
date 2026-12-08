@@ -22696,7 +22696,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/1521694644423.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
