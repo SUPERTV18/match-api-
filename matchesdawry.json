@@ -22411,7 +22411,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اسيا 2 x",
+    "league": "دوري ابطال اسيا 2",
     "title": "الخالدية × الكويت",
     "time": "2026-12-09T18:00:00",
     "team1": {
@@ -22423,7 +22423,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/7471694354180.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein6hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein6hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein6sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein6low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2",
