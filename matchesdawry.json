@@ -22359,6 +22359,10 @@
     "extra": false,
     "channels": [
       {
+        "name": "SOLO 5",
+        "url": "go:SOLO5"
+      },
+      {
         "name": "FHD",
         "url": "go:Bein7hd"
       },
