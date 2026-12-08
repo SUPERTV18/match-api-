@@ -644,7 +644,13 @@
     },
     {
       "name": "الزمالك",
-      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7971694082496.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "الجيش الرواندي",
@@ -770,7 +776,13 @@
     },
     {
       "name": "المصري",
-      "flag": "https://imgs.ysscores.com/teams/128/1521694644423.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1521694644423.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1521694644423.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "النهضة",
@@ -828,7 +840,13 @@
     },
     {
       "name": "مودرن سبورت",
-      "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5391724147326.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "وادي دجلة",
@@ -1272,7 +1290,13 @@
     },
     {
       "name": "القناة",
-      "flag": "https://imgs.ysscores.com/teams/128/5821715097236.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5821715097236.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5821715097236.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "أبو قير",
