@@ -22561,7 +22561,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اوروبا x",
+    "league": "دوري ابطال اوروبا",
     "title": "شتوتجارت × ليل",
     "time": "2026-12-09T22:00:00",
     "team1": {
@@ -22573,7 +22573,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/381690287334.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein6hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein6hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein6sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein6low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
