@@ -22546,7 +22546,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اوروبا x",
+    "league": "دوري ابطال اوروبا",
     "title": "آيندهوفن × أتلتيكو مدريد",
     "time": "2026-12-09T22:00:00",
     "team1": {
@@ -22558,7 +22558,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/1431719588699.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein5hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein5hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein5sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein5low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اوروبا",
