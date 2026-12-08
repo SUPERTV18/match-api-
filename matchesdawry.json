@@ -22441,7 +22441,7 @@
     "channels": []
   },
   {
-    "league": "دوري ابطال اسيا 2 x",
+    "league": "دوري ابطال اسيا 2",
     "title": "النهضة × الفيصلي",
     "time": "2026-12-09T18:00:00",
     "team1": {
@@ -22453,7 +22453,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/17889795135313.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein8hd"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein8sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein8low"
+      }
+    ]
   },
   {
     "league": "دوري ابطال اسيا 2",
