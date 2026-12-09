@@ -23497,7 +23497,7 @@
     "channels": []
   },
   {
-    "league": "دوري المؤتمر الأوروبي x",
+    "league": "دوري المؤتمر الأوروبي",
     "title": "سينت ترويدن × أياكس أمستردام",
     "time": "2026-12-10T22:00:00",
     "team1": {
@@ -23509,7 +23509,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/1361751718344.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "HD",
+        "url": "go:Bein9hd"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein9sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein9low"
+      }
+    ]
   },
   {
     "league": "دوري المؤتمر الأوروبي x",
