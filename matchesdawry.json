@@ -23239,7 +23239,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاوروبي x",
+    "league": "الدوري الاوروبي",
     "title": "مارسيليا × سيلتا فيغو",
     "time": "2026-12-10T19:45:00",
     "team1": {
@@ -23251,7 +23251,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/9611690196747.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "4K",
+        "url": "go:server2"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein2hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein2hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein2sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein2low"
+      },
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      }
+    ]
   },
   {
     "league": "الدوري الاوروبي",
