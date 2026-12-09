@@ -23548,7 +23548,7 @@
     "channels": []
   },
   {
-    "league": "الدوري المصري x",
+    "league": "الدوري المصري",
     "title": "غزل المحلة × الأهلي",
     "time": "2026-12-10T20:00:00",
     "team1": {
@@ -23560,7 +23560,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      }
+    ]
   },
   {
     "league": "دوري المؤتمر الأوروبي",
