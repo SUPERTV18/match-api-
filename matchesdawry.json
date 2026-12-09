@@ -23290,7 +23290,7 @@
     ]
   },
   {
-    "league": "الدوري الاوروبي x",
+    "league": "الدوري الاوروبي",
     "title": "أندرلخت × هوفنهايم",
     "time": "2026-12-10T19:45:00",
     "team1": {
@@ -23302,7 +23302,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/5141690288816.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 5",
+        "url": "go:ALWAN5"
+      }
+    ]
   },
   {
     "league": "الدوري الاوروبي x",
