@@ -1080,7 +1080,13 @@
     },
     {
       "name": "السنغال",
-      "flag": "https://imgs.ysscores.com/teams/128/1831763086441.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1831763086441.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1831763086441.png"
+      ],
+      "lg": [
+        "كأس العالم تحت 17 سنة"
+      ]
     },
     {
       "name": "العراق",
@@ -1220,7 +1226,13 @@
     },
     {
       "name": "فرنسا",
-      "flag": "https://imgs.ysscores.com/teams/128/2961763078000.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2961763078000.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2961763078000.png"
+      ],
+      "lg": [
+        "كأس العالم تحت 17 سنة"
+      ]
     },
     {
       "name": "التشيك",
@@ -3064,11 +3076,23 @@
     },
     {
       "name": "إيطاليا",
-      "flag": "https://imgs.ysscores.com/teams/128/4141763081186.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4141763081186.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4141763081186.png"
+      ],
+      "lg": [
+        "كأس العالم تحت 17 سنة"
+      ]
     },
     {
       "name": "إسبانيا",
-      "flag": "https://imgs.ysscores.com/teams/128/6231763087210.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6231763087210.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6231763087210.png"
+      ],
+      "lg": [
+        "كأس العالم تحت 17 سنة"
+      ]
     },
     {
       "name": "إنجلترا",
@@ -3300,7 +3324,13 @@
     },
     {
       "name": "بيرو",
-      "flag": "https://imgs.ysscores.com/teams/128/8781763085254.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8781763085254.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8781763085254.png"
+      ],
+      "lg": [
+        "مباراة ودية"
+      ]
     },
     {
       "name": "بوليفيا",
@@ -3916,7 +3946,13 @@
     },
     {
       "name": "بنما",
-      "flag": "https://imgs.ysscores.com/teams/128/7881763084990.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7881763084990.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7881763084990.png"
+      ],
+      "lg": [
+        "مباراة ودية"
+      ]
     },
     {
       "name": "كوبا",
