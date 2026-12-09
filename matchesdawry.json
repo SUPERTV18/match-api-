@@ -23044,7 +23044,7 @@
     ]
   },
   {
-    "league": "الدوري المصري x",
+    "league": "الدوري المصري",
     "title": "السويس بتروجيت × بيراميدز",
     "time": "2026-12-10T17:00:00",
     "team1": {
@@ -23056,7 +23056,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   },
   {
     "league": "الدوري المصري x",
