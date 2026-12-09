@@ -23577,7 +23577,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاوروبي x",
+    "league": "الدوري الاوروبي",
     "title": "باير ليفركوزن × بشكتاش",
     "time": "2026-12-10T22:00:00",
     "team1": {
@@ -23589,7 +23589,32 @@
       "flag": "https://imgs.ysscores.com/teams/128/2171690128210.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      },
+      {
+        "name": "4K",
+        "url": "go:server2"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein2hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein2hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein2sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein2low"
+      }
+    ]
   },
   {
     "league": "الدوري الاوروبي x",
