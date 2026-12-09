@@ -23074,7 +23074,7 @@
     "channels": []
   },
   {
-    "league": "دوري المؤتمر الأوروبي x",
+    "league": "دوري المؤتمر الأوروبي",
     "title": "كيرات × كرايوفا",
     "time": "2026-12-10T17:30:00",
     "team1": {
@@ -23086,7 +23086,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/2521753234950.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      }
+    ]
   },
   {
     "league": "دوري المؤتمر الأوروبي x",
