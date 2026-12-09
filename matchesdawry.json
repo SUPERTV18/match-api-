@@ -23254,7 +23254,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاوروبي x",
+    "league": "الدوري الاوروبي",
     "title": "رين × دينامو زغرب",
     "time": "2026-12-10T19:45:00",
     "team1": {
@@ -23266,7 +23266,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/7051690823026.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein4hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein4hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein4sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein4low"
+      }
+    ]
   },
   {
     "league": "الدوري الاوروبي x",
