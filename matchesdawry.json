@@ -23791,7 +23791,7 @@
     "channels": []
   },
   {
-    "league": "الدوري الاوروبي x",
+    "league": "الدوري الاوروبي",
     "title": "بورنموث × فيكتوريا بيلزن",
     "time": "2026-12-10T22:00:00",
     "team1": {
@@ -23803,7 +23803,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/1111690370499.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 3",
+        "url": "go:ALWAN3"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein4hd"
+      },
+      {
+        "name": "HD",
+        "url": "go:Bein4hd2"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein4sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein4low"
+      }
+    ]
   },
   {
     "league": "الدوري الاوروبي x",
