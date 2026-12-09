@@ -22786,6 +22786,10 @@
         "url": "go:ALWAN2"
       },
       {
+        "name": "SOLO 3",
+        "url": "go:SOLO3"
+      },
+      {
         "name": "4K",
         "url": "go:server3"
       },
