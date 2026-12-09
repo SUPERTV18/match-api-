@@ -23064,7 +23064,7 @@
     ]
   },
   {
-    "league": "الدوري المصري x",
+    "league": "الدوري المصري",
     "title": "بترول أسيوط × نادي زد",
     "time": "2026-12-10T17:00:00",
     "team1": {
@@ -23076,7 +23076,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport Plus",
+        "url": "go:ONTime3"
+      }
+    ]
   },
   {
     "league": "دوري المؤتمر الأوروبي",
