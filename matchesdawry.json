@@ -23044,6 +23044,36 @@
     ]
   },
   {
+    "league": "مباراة ودية x",
+    "title": "بيرو × بنما",
+    "time": "2026-12-10T01:00:00",
+    "team1": {
+      "name": "بيرو",
+      "flag": "https://imgs.ysscores.com/teams/128/8781763085254.png"
+    },
+    "team2": {
+      "name": "بنما",
+      "flag": "https://imgs.ysscores.com/teams/128/7881763084990.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "إسبانيا × السنغال",
+    "time": "2026-12-10T15:00:00",
+    "team1": {
+      "name": "إسبانيا",
+      "flag": "https://imgs.ysscores.com/teams/128/6231763087210.png"
+    },
+    "team2": {
+      "name": "السنغال",
+      "flag": "https://imgs.ysscores.com/teams/128/1831763086441.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "الدوري المصري",
     "title": "السويس بتروجيت × بيراميدز",
     "time": "2026-12-10T17:00:00",
@@ -23082,6 +23112,21 @@
         "url": "go:ONTime3"
       }
     ]
+  },
+  {
+    "league": "كأس العالم تحت 17 سنة x",
+    "title": "فرنسا × إيطاليا",
+    "time": "2026-12-10T17:00:00",
+    "team1": {
+      "name": "فرنسا",
+      "flag": "https://imgs.ysscores.com/teams/128/2961763078000.png"
+    },
+    "team2": {
+      "name": "إيطاليا",
+      "flag": "https://imgs.ysscores.com/teams/128/4141763081186.png"
+    },
+    "extra": false,
+    "channels": []
   },
   {
     "league": "دوري المؤتمر الأوروبي",
