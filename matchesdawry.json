@@ -24059,7 +24059,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/4171690300306.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:server10"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman2HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman2SD"
+      }
+    ]
   },
   {
     "league": "دوري روشن السعودي",
