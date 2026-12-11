@@ -24875,7 +24875,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/17927788083961.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "HD",
+        "url": "go:Bein8hd"
+      },
+      {
+        "name": "SD",
+        "url": "go:Bein8sd"
+      },
+      {
+        "name": "LOW",
+        "url": "go:Bein8low"
+      },
+      {
+        "name": "ENTV",
+        "url": "go:ENTV"
+      }
+    ]
   },
   {
     "league": "الدوري الايطالي",
