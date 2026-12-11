@@ -261,7 +261,8 @@
         "https://imgs.ysscores.com/teams/128/6611724280721.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "دوري روشن السعودي"
       ]
     },
     {
@@ -335,7 +336,8 @@
         "https://imgs.ysscores.com/teams/128/8761690298716.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "دوري روشن السعودي"
       ]
     },
     {
@@ -363,7 +365,8 @@
         "https://imgs.ysscores.com/teams/128/2231690298782.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "دوري روشن السعودي"
       ]
     },
     {
@@ -916,7 +919,13 @@
     },
     {
       "name": "الخلود",
-      "flag": "https://imgs.ysscores.com/teams/128/17877785272858.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17877785272858.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17877785272858.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "فيورنتينا",
@@ -998,7 +1007,13 @@
     },
     {
       "name": "تولوز",
-      "flag": "https://imgs.ysscores.com/teams/128/5161690287967.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5161690287967.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5161690287967.png"
+      ],
+      "lg": [
+        "الدوري الفرنسي"
+      ]
     },
     {
       "name": "نيوكاسل يونايتد",
@@ -1939,7 +1954,13 @@
     },
     {
       "name": "آمد سبورتيف",
-      "flag": "https://imgs.ysscores.com/teams/128/17874487583392.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17874487583392.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17874487583392.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "نوتينغهام",
@@ -2218,7 +2239,13 @@
     },
     {
       "name": "فروزينوني",
-      "flag": "https://imgs.ysscores.com/teams/128/5761690283004.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5761690283004.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5761690283004.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "تورينو",
@@ -2614,7 +2641,13 @@
     },
     {
       "name": "أوكسير",
-      "flag": "https://imgs.ysscores.com/teams/128/8671690370530.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8671690370530.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8671690370530.png"
+      ],
+      "lg": [
+        "الدوري الفرنسي"
+      ]
     },
     {
       "name": "المغرب الفاسي",
@@ -3976,7 +4009,13 @@
     },
     {
       "name": "هامبورغ",
-      "flag": "https://imgs.ysscores.com/teams/128/261690370540.png"
+      "flag": "https://imgs.ysscores.com/teams/128/261690370540.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/261690370540.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "الجمارك",
@@ -4752,6 +4791,9 @@
       "flag": "https://imgs.ysscores.com/teams/128/4171690300306.png",
       "src": [
         "https://imgs.ysscores.com/teams/128/4171690300306.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
       ]
     },
     {
@@ -4855,7 +4897,8 @@
         "https://imgs.ysscores.com/teams/128/9091751485160.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "دوري روشن السعودي"
       ]
     },
     {
