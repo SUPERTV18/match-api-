@@ -24373,7 +24373,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/111690298803.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MULTI",
+        "url": "go:server10"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman2HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman2SD"
+      }
+    ]
   },
   {
     "league": "الدوري الالماني",
