@@ -24491,7 +24491,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server9"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman1HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman1SD"
+      }
+    ]
   },
   {
     "league": "الدوري الفرنسي",
