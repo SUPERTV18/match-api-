@@ -2259,7 +2259,13 @@
     },
     {
       "name": "راسينغ",
-      "flag": "https://imgs.ysscores.com/teams/128/3011761516113.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3011761516113.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3011761516113.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "سامسون سبور",
@@ -2361,7 +2367,13 @@
     },
     {
       "name": "ليتشي",
-      "flag": "https://imgs.ysscores.com/teams/128/9031690283003.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9031690283003.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9031690283003.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "دوقرة",
