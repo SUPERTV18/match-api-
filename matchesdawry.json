@@ -24045,5 +24045,125 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "القادسية × الفتح",
+    "time": "2026-12-11T13:40:00",
+    "team1": {
+      "name": "القادسية",
+      "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png"
+    },
+    "team2": {
+      "name": "الفتح",
+      "flag": "https://imgs.ysscores.com/teams/128/4171690300306.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الخلود × الهلال",
+    "time": "2026-12-11T16:50:00",
+    "team1": {
+      "name": "الخلود",
+      "flag": "https://imgs.ysscores.com/teams/128/17877785272858.png"
+    },
+    "team2": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري التركي",
+    "title": "تشوروم × آمد سبورتيف",
+    "time": "2026-12-11T19:00:00",
+    "team1": {
+      "name": "تشوروم",
+      "flag": "https://imgs.ysscores.com/teams/128/17887103739717.png"
+    },
+    "team2": {
+      "name": "آمد سبورتيف",
+      "flag": "https://imgs.ysscores.com/teams/128/17874487583392.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الاتحاد × الأهلي",
+    "time": "2026-12-11T19:30:00",
+    "team1": {
+      "name": "الاتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+    },
+    "team2": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الالماني",
+    "title": "هامبورغ × شالكه",
+    "time": "2026-12-11T21:30:00",
+    "team1": {
+      "name": "هامبورغ",
+      "flag": "https://imgs.ysscores.com/teams/128/261690370540.png"
+    },
+    "team2": {
+      "name": "شالكه",
+      "flag": "https://imgs.ysscores.com/teams/128/7011690370555.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الفرنسي",
+    "title": "أوكسير × تولوز",
+    "time": "2026-12-11T21:45:00",
+    "team1": {
+      "name": "أوكسير",
+      "flag": "https://imgs.ysscores.com/teams/128/8671690370530.png"
+    },
+    "team2": {
+      "name": "تولوز",
+      "flag": "https://imgs.ysscores.com/teams/128/5161690287967.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "أودينيزي × فروزينوني",
+    "time": "2026-12-11T21:45:00",
+    "team1": {
+      "name": "أودينيزي",
+      "flag": "https://imgs.ysscores.com/teams/128/8741690284718.png"
+    },
+    "team2": {
+      "name": "فروزينوني",
+      "flag": "https://imgs.ysscores.com/teams/128/5761690283004.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "إلتشي × إشبيلية",
+    "time": "2026-12-11T22:00:00",
+    "team1": {
+      "name": "إلتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/6441698766179.png"
+    },
+    "team2": {
+      "name": "إشبيلية",
+      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
