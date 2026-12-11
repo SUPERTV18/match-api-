@@ -303,11 +303,23 @@
     },
     {
       "name": "غلطة سراي",
-      "flag": "https://imgs.ysscores.com/teams/128/2081756067376.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2081756067376.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2081756067376.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "برشلونة",
-      "flag": "https://imgs.ysscores.com/teams/128/9541690196746.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9541690196746.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9541690196746.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "فايكنج",
@@ -500,11 +512,23 @@
     },
     {
       "name": "ليفربول",
-      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4081724601375.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "فياريال",
-      "flag": "https://imgs.ysscores.com/teams/128/7121690196747.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7121690196747.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7121690196747.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "نابولي",
@@ -538,7 +562,13 @@
     },
     {
       "name": "كومو",
-      "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8641690823614.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "مانشستر يونايتد",
@@ -879,7 +909,13 @@
     },
     {
       "name": "التعاون",
-      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9971724321815.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "مجدبرج",
@@ -895,7 +931,13 @@
     },
     {
       "name": "تشيلسي",
-      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2571690118280.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "مودرن سبورت",
@@ -947,11 +989,23 @@
     },
     {
       "name": "الشباب",
-      "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4261690298871.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "ليفانتي",
-      "flag": "https://imgs.ysscores.com/teams/128/2601690370530.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2601690370530.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2601690370530.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "برابتون",
@@ -1003,7 +1057,13 @@
     },
     {
       "name": "نادي باريس",
-      "flag": "https://imgs.ysscores.com/teams/128/6551690370501.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6551690370501.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6551690370501.png"
+      ],
+      "lg": [
+        "الدوري الفرنسي"
+      ]
     },
     {
       "name": "تولوز",
@@ -1371,7 +1431,13 @@
     },
     {
       "name": "مان سيتي",
-      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4481690118308.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "أرسنال",
@@ -1461,7 +1527,13 @@
     },
     {
       "name": "باريس",
-      "flag": "https://imgs.ysscores.com/teams/128/4461690287785.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4461690287785.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4461690287785.png"
+      ],
+      "lg": [
+        "الدوري الفرنسي"
+      ]
     },
     {
       "name": "ملبورن فيكتوري",
@@ -1888,7 +1960,13 @@
     },
     {
       "name": "الحزم",
-      "flag": "https://imgs.ysscores.com/teams/128/111690298803.png"
+      "flag": "https://imgs.ysscores.com/teams/128/111690298803.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/111690298803.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "بروكسي",
@@ -1896,7 +1974,13 @@
     },
     {
       "name": "نيوم",
-      "flag": "https://imgs.ysscores.com/teams/128/9361751106662.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9361751106662.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9361751106662.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "مصر للتأمين",
@@ -1904,7 +1988,13 @@
     },
     {
       "name": "ليدز يونايتد",
-      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4691690458244.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "إلفيرسبيرج",
@@ -1922,7 +2012,13 @@
     },
     {
       "name": "الاتفاق",
-      "flag": "https://imgs.ysscores.com/teams/128/1151690298845.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1151690298845.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1151690298845.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "هال سيتي",
@@ -2080,7 +2176,13 @@
     },
     {
       "name": "ألافيس",
-      "flag": "https://imgs.ysscores.com/teams/128/2381690196746.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2381690196746.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2381690196746.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "إيفرتون",
@@ -2279,11 +2381,23 @@
     },
     {
       "name": "فرانكفورت",
-      "flag": "https://imgs.ysscores.com/teams/128/231690288818.png"
+      "flag": "https://imgs.ysscores.com/teams/128/231690288818.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/231690288818.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "أوجسبورغ",
-      "flag": "https://imgs.ysscores.com/teams/128/7221690288817.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7221690288817.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7221690288817.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "دوفر",
@@ -2609,7 +2723,13 @@
     },
     {
       "name": "بولونيا",
-      "flag": "https://imgs.ysscores.com/teams/128/4281690283003.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4281690283003.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4281690283003.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "أوساسونا",
@@ -2767,7 +2887,13 @@
     },
     {
       "name": "صن داونز",
-      "flag": "https://imgs.ysscores.com/teams/128/5061694715092.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5061694715092.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5061694715092.png"
+      ],
+      "lg": [
+        "كأس القارات للأندية"
+      ]
     },
     {
       "name": "اتحاد العاصمة",
@@ -2797,11 +2923,23 @@
     },
     {
       "name": "برينتفورد",
-      "flag": "https://imgs.ysscores.com/teams/128/4791690118957.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4791690118957.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4791690118957.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "إيبسويتش",
-      "flag": "https://imgs.ysscores.com/teams/128/8291690370545.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8291690370545.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8291690370545.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "لوسيل",
@@ -2941,7 +3079,13 @@
     },
     {
       "name": "شباب بلوزداد",
-      "flag": "https://imgs.ysscores.com/teams/128/17843043734495.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17843043734495.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17843043734495.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "أولدهام أثليتيك",
@@ -4005,7 +4149,13 @@
     },
     {
       "name": "مونشنغلادباخ",
-      "flag": "https://imgs.ysscores.com/teams/128/4571690288818.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4571690288818.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4571690288818.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "هامبورغ",
@@ -4777,7 +4927,13 @@
     },
     {
       "name": "ريد أروز",
-      "flag": "https://imgs.ysscores.com/teams/128/17927788083961.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17927788083961.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17927788083961.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "الاهلي",
@@ -4887,7 +5043,8 @@
         "https://imgs.ysscores.com/teams/128/17936673963456.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "دوري روشن السعودي"
       ]
     },
     {
@@ -4933,7 +5090,8 @@
     "دوري ORA": "الدوري المصري",
     "كأس الكونفيدرالية | الأدوار الإقصائية": "كأس الكونفيدرالية",
     "دوري أبطال آسيا للنخبة": "دوري ابطال اسيا للنخبة",
-    "دوري أبطال أفريقيا": "دوري ابطال افريقيا"
+    "دوري أبطال أفريقيا": "دوري ابطال افريقيا",
+    "كأس إنتركونتيننتال": "كأس القارات للأندية"
   },
   "broadcasts": {
     "byLeague": {},
