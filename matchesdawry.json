@@ -24755,6 +24755,21 @@
     ]
   },
   {
+    "league": "الدوري الايطالي",
+    "title": "ليتشي × ساسولو",
+    "time": "2026-12-12T19:00:00",
+    "team1": {
+      "name": "ليتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/9031690283003.png"
+    },
+    "team2": {
+      "name": "ساسولو",
+      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
     "league": "الدوري الاسباني",
     "title": "ملقا × برشلونة",
     "time": "2026-12-12T19:30:00",
@@ -24925,5 +24940,20 @@
         "url": "go:SHASHA2"
       }
     ]
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "ريال بيتيس × راسينغ",
+    "time": "2026-12-12T22:00:00",
+    "team1": {
+      "name": "ريال بيتيس",
+      "flag": "https://imgs.ysscores.com/teams/128/17645945054618.png"
+    },
+    "team2": {
+      "name": "راسينغ",
+      "flag": "https://imgs.ysscores.com/teams/128/3011761516113.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
