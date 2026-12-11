@@ -24439,7 +24439,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/7221690288817.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي",
