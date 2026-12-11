@@ -24074,7 +24074,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server10"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman2HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman2SD"
+      }
+    ]
   },
   {
     "league": "الدوري التركي",
