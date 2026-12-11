@@ -24121,7 +24121,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server9"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman1HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman1SD"
+      }
+    ]
   },
   {
     "league": "الدوري الالماني",
