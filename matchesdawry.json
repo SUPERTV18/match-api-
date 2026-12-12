@@ -25551,7 +25551,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/7151690288816.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 4",
+        "url": "go:ALWAN4"
+      },
+      {
+        "name": "MBC Action",
+        "url": "go:mbcaction"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي",
