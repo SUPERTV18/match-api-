@@ -25269,10 +25269,6 @@
     "extra": false,
     "channels": [
       {
-        "name": "SUPER TV 3",
-        "url": "go:supertv3"
-      },
-      {
         "name": "ALWAN 6",
         "url": "go:ALWAN6"
       },
