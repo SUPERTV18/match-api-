@@ -25775,7 +25775,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   },
   {
     "league": "الدوري التركي",
