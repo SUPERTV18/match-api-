@@ -25741,5 +25741,140 @@
         "url": "go:Bein2low"
       }
     ]
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "سموحة × الزمالك",
+    "time": "2026-12-14T17:00:00",
+    "team1": {
+      "name": "سموحة",
+      "flag": "https://imgs.ysscores.com/teams/128/481694082088.png"
+    },
+    "team2": {
+      "name": "الزمالك",
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "نادي زد × السويس بتروجيت",
+    "time": "2026-12-14T17:00:00",
+    "team1": {
+      "name": "نادي زد",
+      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
+    },
+    "team2": {
+      "name": "السويس بتروجيت",
+      "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري التركي",
+    "title": "غازي عنتاب × بشكتاش",
+    "time": "2026-12-14T19:00:00",
+    "team1": {
+      "name": "غازي عنتاب",
+      "flag": "https://imgs.ysscores.com/teams/128/3061690127435.png"
+    },
+    "team2": {
+      "name": "بشكتاش",
+      "flag": "https://imgs.ysscores.com/teams/128/2171690128210.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "أتالانتا × جنوى",
+    "time": "2026-12-14T19:30:00",
+    "team1": {
+      "name": "أتالانتا",
+      "flag": "https://imgs.ysscores.com/teams/128/17795813126107.png"
+    },
+    "team2": {
+      "name": "جنوى",
+      "flag": "https://imgs.ysscores.com/teams/128/1891690283004.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "بيراميدز × البنك الأهلي",
+    "time": "2026-12-14T20:00:00",
+    "team1": {
+      "name": "بيراميدز",
+      "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
+    },
+    "team2": {
+      "name": "البنك الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الأهلي × بترول أسيوط",
+    "time": "2026-12-14T20:00:00",
+    "team1": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
+    },
+    "team2": {
+      "name": "بترول أسيوط",
+      "flag": "https://imgs.ysscores.com/teams/128/5831736286055.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "يوفنتوس × مونزا",
+    "time": "2026-12-14T21:45:00",
+    "team1": {
+      "name": "يوفنتوس",
+      "flag": "https://imgs.ysscores.com/teams/128/9331690283003.png"
+    },
+    "team2": {
+      "name": "مونزا",
+      "flag": "https://imgs.ysscores.com/teams/128/5671690283001.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "إسبانيول × سيلتا فيغو",
+    "time": "2026-12-14T22:00:00",
+    "team1": {
+      "name": "إسبانيول",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690370529.png"
+    },
+    "team2": {
+      "name": "سيلتا فيغو",
+      "flag": "https://imgs.ysscores.com/teams/128/9611690196747.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "هال سيتي × توتنهام",
+    "time": "2026-12-14T22:00:00",
+    "team1": {
+      "name": "هال سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
+    },
+    "team2": {
+      "name": "توتنهام",
+      "flag": "https://imgs.ysscores.com/teams/128/2501692467226.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
