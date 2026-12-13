@@ -967,7 +967,13 @@
     },
     {
       "name": "مونزا",
-      "flag": "https://imgs.ysscores.com/teams/128/5671690283001.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5671690283001.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5671690283001.png"
+      ],
+      "lg": [
+        "الدوري الايطالي"
+      ]
     },
     {
       "name": "تشيلسي",
@@ -1081,7 +1087,13 @@
     },
     {
       "name": "غازي عنتاب",
-      "flag": "https://imgs.ysscores.com/teams/128/3061690127435.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3061690127435.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3061690127435.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "راسينج",
@@ -1978,7 +1990,8 @@
         "https://imgs.ysscores.com/teams/128/9611690196747.png"
       ],
       "lg": [
-        "الدوري الاوروبي"
+        "الدوري الاوروبي",
+        "الدوري الاسباني"
       ]
     },
     {
@@ -2083,7 +2096,13 @@
     },
     {
       "name": "هال سيتي",
-      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3801690370535.png"
+      ],
+      "lg": [
+        "الدوري الانجليزي"
+      ]
     },
     {
       "name": "فولهام",
@@ -2734,7 +2753,13 @@
     },
     {
       "name": "إسبانيول",
-      "flag": "https://imgs.ysscores.com/teams/128/4481690370529.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4481690370529.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4481690370529.png"
+      ],
+      "lg": [
+        "الدوري الاسباني"
+      ]
     },
     {
       "name": "لاكورونيا",
