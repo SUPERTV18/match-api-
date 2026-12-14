@@ -324,7 +324,8 @@
         "https://imgs.ysscores.com/teams/128/9541690196746.png"
       ],
       "lg": [
-        "الدوري الاسباني"
+        "الدوري الاسباني",
+        "كأس ملك إسبانيا"
       ]
     },
     {
@@ -1488,7 +1489,8 @@
         "https://imgs.ysscores.com/teams/128/4481690118308.png"
       ],
       "lg": [
-        "الدوري الانجليزي"
+        "الدوري الانجليزي",
+        "كأس الرابطة الإنجليزية"
       ]
     },
     {
@@ -2709,7 +2711,13 @@
     },
     {
       "name": "برادفورد سيتي",
-      "flag": "https://imgs.ysscores.com/teams/128/2951690370527.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2951690370527.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2951690370527.png"
+      ],
+      "lg": [
+        "كأس الرابطة الإنجليزية"
+      ]
     },
     {
       "name": "مارين",
@@ -2844,7 +2852,8 @@
         "https://imgs.ysscores.com/teams/128/4281690283003.png"
       ],
       "lg": [
-        "الدوري الايطالي"
+        "الدوري الايطالي",
+        "كأس إيطاليا"
       ]
     },
     {
@@ -5198,6 +5207,26 @@
       ],
       "lg": [
         "دوري المؤتمر الأوروبي"
+      ]
+    },
+    {
+      "name": "باليرمو",
+      "flag": "https://imgs.ysscores.com/teams/128/7091750168797.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7091750168797.png"
+      ],
+      "lg": [
+        "كأس إيطاليا"
+      ]
+    },
+    {
+      "name": "ريال سرقسطة",
+      "flag": "https://imgs.ysscores.com/teams/128/17972847092035.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17972847092035.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
       ]
     }
   ],
