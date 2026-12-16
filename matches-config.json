@@ -490,7 +490,8 @@
         "https://imgs.ysscores.com/teams/128/1871690196746.png"
       ],
       "lg": [
-        "الدوري الاسباني"
+        "الدوري الاسباني",
+        "كأس ملك إسبانيا"
       ]
     },
     {
@@ -898,7 +899,13 @@
     },
     {
       "name": "فليتوود تاون",
-      "flag": "https://imgs.ysscores.com/teams/128/3891690370559.png"
+      "flag": "https://imgs.ysscores.com/teams/128/3891690370559.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/3891690370559.png"
+      ],
+      "lg": [
+        "كأس الرابطة الإنجليزية"
+      ]
     },
     {
       "name": "الكويت",
@@ -2248,7 +2255,13 @@
     },
     {
       "name": "الرياض",
-      "flag": "https://imgs.ysscores.com/teams/128/7341730889148.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7341730889148.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7341730889148.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "فينيسا",
@@ -2287,7 +2300,8 @@
         "https://imgs.ysscores.com/teams/128/8461690118694.png"
       ],
       "lg": [
-        "الدوري الانجليزي"
+        "الدوري الانجليزي",
+        "كأس الرابطة الإنجليزية"
       ]
     },
     {
@@ -2881,7 +2895,8 @@
         "https://imgs.ysscores.com/teams/128/1061690197944.png"
       ],
       "lg": [
-        "الدوري الاسباني"
+        "الدوري الاسباني",
+        "كأس ملك إسبانيا"
       ]
     },
     {
@@ -4238,7 +4253,13 @@
     },
     {
       "name": "تنريفي",
-      "flag": "https://imgs.ysscores.com/teams/128/9301690370544.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9301690370544.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9301690370544.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
     },
     {
       "name": "ديبورتيفا مينيرا",
@@ -4528,7 +4549,13 @@
     },
     {
       "name": "أبها",
-      "flag": "https://imgs.ysscores.com/teams/128/9091690299913.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9091690299913.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9091690299913.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "بافوس",
@@ -5036,7 +5063,13 @@
     },
     {
       "name": "ريال أفيلا",
-      "flag": "https://imgs.ysscores.com/teams/128/8261728754146.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8261728754146.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8261728754146.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
     },
     {
       "name": "أموريبييتا",
@@ -5248,6 +5281,46 @@
       "flag": "https://imgs.ysscores.com/teams/128/6321698830561.png",
       "src": [
         "https://imgs.ysscores.com/teams/128/6321698830561.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
+    },
+    {
+      "name": "قادش",
+      "flag": "https://imgs.ysscores.com/teams/128/17931822502105.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17931822502105.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
+    },
+    {
+      "name": "سبورتينغ خيخون",
+      "flag": "https://imgs.ysscores.com/teams/128/17962410483202.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17962410483202.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
+    },
+    {
+      "name": "أندورا",
+      "flag": "https://imgs.ysscores.com/teams/128/6061690370577.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6061690370577.png"
+      ],
+      "lg": [
+        "كأس ملك إسبانيا"
+      ]
+    },
+    {
+      "name": "غرناطة",
+      "flag": "https://imgs.ysscores.com/teams/128/1211690196743.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1211690196743.png"
       ],
       "lg": [
         "كأس ملك إسبانيا"
