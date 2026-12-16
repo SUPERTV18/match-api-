@@ -26306,5 +26306,380 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الرياض × الاتحاد",
+    "time": "2026-12-17T16:45:00",
+    "team1": {
+      "name": "الرياض",
+      "flag": "https://imgs.ysscores.com/teams/128/7341730889148.png"
+    },
+    "team2": {
+      "name": "الاتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الهلال × أبها",
+    "time": "2026-12-17T18:00:00",
+    "team1": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "team2": {
+      "name": "أبها",
+      "flag": "https://imgs.ysscores.com/teams/128/9091690299913.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا",
+    "title": "قادش × سبورتينغ خيخون",
+    "time": "2026-12-17T20:00:00",
+    "team1": {
+      "name": "قادش",
+      "flag": "https://imgs.ysscores.com/teams/128/17931822502105.png"
+    },
+    "team2": {
+      "name": "سبورتينغ خيخون",
+      "flag": "https://imgs.ysscores.com/teams/128/17962410483202.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا",
+    "title": "أندورا × تنريفي",
+    "time": "2026-12-17T20:00:00",
+    "team1": {
+      "name": "أندورا",
+      "flag": "https://imgs.ysscores.com/teams/128/6061690370577.png"
+    },
+    "team2": {
+      "name": "تنريفي",
+      "flag": "https://imgs.ysscores.com/teams/128/9301690370544.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "أتالانتا × ميالبي",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "أتالانتا",
+      "flag": "https://imgs.ysscores.com/teams/128/17795813126107.png"
+    },
+    "team2": {
+      "name": "ميالبي",
+      "flag": "https://imgs.ysscores.com/teams/128/6581690370514.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "سبورتينغ براغا × إيجناتيا",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "سبورتينغ براغا",
+      "flag": "https://imgs.ysscores.com/teams/128/2631690385875.png"
+    },
+    "team2": {
+      "name": "إيجناتيا",
+      "flag": "https://imgs.ysscores.com/teams/128/4691690370552.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "أياكس أمستردام × خيتافي",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "أياكس أمستردام",
+      "flag": "https://imgs.ysscores.com/teams/128/1361751718344.png"
+    },
+    "team2": {
+      "name": "خيتافي",
+      "flag": "https://imgs.ysscores.com/teams/128/3451691957863.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "موناكو × لينكولن ريد",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "موناكو",
+      "flag": "https://imgs.ysscores.com/teams/128/3861690287583.png"
+    },
+    "team2": {
+      "name": "لينكولن ريد",
+      "flag": "https://imgs.ysscores.com/teams/128/6421690818566.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "ميتييلاند × هايدوك سبليت",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "ميتييلاند",
+      "flag": "https://imgs.ysscores.com/teams/128/7731691095830.png"
+    },
+    "team2": {
+      "name": "هايدوك سبليت",
+      "flag": "https://imgs.ysscores.com/teams/128/7841690370553.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "ريد ستار بلغراد × طرابزون سبور",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "ريد ستار بلغراد",
+      "flag": "https://imgs.ysscores.com/teams/128/7061690370536.png"
+    },
+    "team2": {
+      "name": "طرابزون سبور",
+      "flag": "https://imgs.ysscores.com/teams/128/7531690127980.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "جينت × بران",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "جينت",
+      "flag": "https://imgs.ysscores.com/teams/128/1061690370549.png"
+    },
+    "team2": {
+      "name": "بران",
+      "flag": "https://imgs.ysscores.com/teams/128/9801690370526.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "باناثينايكوس × برايتون",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "باناثينايكوس",
+      "flag": "https://imgs.ysscores.com/teams/128/8301690821553.png"
+    },
+    "team2": {
+      "name": "برايتون",
+      "flag": "https://imgs.ysscores.com/teams/128/2271696710594.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "بافوس × هارتس",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "بافوس",
+      "flag": "https://imgs.ysscores.com/teams/128/4071690370494.png"
+    },
+    "team2": {
+      "name": "هارتس",
+      "flag": "https://imgs.ysscores.com/teams/128/7521690370544.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "لوجانو × سينت ترويدن",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "لوجانو",
+      "flag": "https://imgs.ysscores.com/teams/128/571690370510.png"
+    },
+    "team2": {
+      "name": "سينت ترويدن",
+      "flag": "https://imgs.ysscores.com/teams/128/6271690370550.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "تفينتي أنشخيده × كيرات",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "تفينتي أنشخيده",
+      "flag": "https://imgs.ysscores.com/teams/128/7451690996868.png"
+    },
+    "team2": {
+      "name": "كيرات",
+      "flag": "https://imgs.ysscores.com/teams/128/5591718101124.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "بوراك × ريغا",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "بوراك",
+      "flag": "https://imgs.ysscores.com/teams/128/4851751838527.png"
+    },
+    "team2": {
+      "name": "ريغا",
+      "flag": "https://imgs.ysscores.com/teams/128/9601722539340.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "كرايوفا × كوبنهاغن",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "كرايوفا",
+      "flag": "https://imgs.ysscores.com/teams/128/2521753234950.png"
+    },
+    "team2": {
+      "name": "كوبنهاغن",
+      "flag": "https://imgs.ysscores.com/teams/128/1701690822703.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "يابلونك × إيبيريا",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "يابلونك",
+      "flag": "https://imgs.ysscores.com/teams/128/7761690370506.png"
+    },
+    "team2": {
+      "name": "إيبيريا",
+      "flag": "https://imgs.ysscores.com/teams/128/3841690370576.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "نوردشيلاند × بالوسيور",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "نوردشيلاند",
+      "flag": "https://imgs.ysscores.com/teams/128/3791691096589.png"
+    },
+    "team2": {
+      "name": "بالوسيور",
+      "flag": "https://imgs.ysscores.com/teams/128/2361751839313.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "ديسكالديز × اوروس",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "ديسكالديز",
+      "flag": "https://imgs.ysscores.com/teams/128/6081751841621.png"
+    },
+    "team2": {
+      "name": "اوروس",
+      "flag": "https://imgs.ysscores.com/teams/128/5081691095768.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "سسكا صوفيا × ثون",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "سسكا صوفيا",
+      "flag": "https://imgs.ysscores.com/teams/128/2341748285214.png"
+    },
+    "team2": {
+      "name": "ثون",
+      "flag": "https://imgs.ysscores.com/teams/128/9991690370555.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري المؤتمر الأوروبي",
+    "title": "زالجيريس × فرايبورغ",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "زالجيريس",
+      "flag": "https://imgs.ysscores.com/teams/128/6791737200148.png"
+    },
+    "team2": {
+      "name": "فرايبورغ",
+      "flag": "https://imgs.ysscores.com/teams/128/4771690288817.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا",
+    "title": "ريال أفيلا × ريال مدريد",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "ريال أفيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/8261728754146.png"
+    },
+    "team2": {
+      "name": "ريال مدريد",
+      "flag": "https://imgs.ysscores.com/teams/128/1871690196746.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس ملك إسبانيا",
+    "title": "غرناطة × أتلتيك بلباو",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "غرناطة",
+      "flag": "https://imgs.ysscores.com/teams/128/1211690196743.png"
+    },
+    "team2": {
+      "name": "أتلتيك بلباو",
+      "flag": "https://imgs.ysscores.com/teams/128/1061690197944.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس الرابطة الإنجليزية",
+    "title": "فليتوود تاون × إيفرتون",
+    "time": "2026-12-17T22:00:00",
+    "team1": {
+      "name": "فليتوود تاون",
+      "flag": "https://imgs.ysscores.com/teams/128/3891690370559.png"
+    },
+    "team2": {
+      "name": "إيفرتون",
+      "flag": "https://imgs.ysscores.com/teams/128/8461690118694.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
