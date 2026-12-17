@@ -1114,7 +1114,13 @@
     },
     {
       "name": "قاسم باشا",
-      "flag": "https://imgs.ysscores.com/teams/128/8131690127512.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8131690127512.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8131690127512.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "أنجيه",
@@ -2407,7 +2413,13 @@
     },
     {
       "name": "الدرعية",
-      "flag": "https://imgs.ysscores.com/teams/128/17835195657588.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17835195657588.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17835195657588.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "تقدم ساقية الدائر",
@@ -4773,7 +4785,13 @@
     },
     {
       "name": "الخليج",
-      "flag": "https://imgs.ysscores.com/teams/128/7451690299071.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7451690299071.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7451690299071.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
+      ]
     },
     {
       "name": "الأهلي طرابلس",
@@ -4925,7 +4943,13 @@
     },
     {
       "name": "مانيما",
-      "flag": "https://imgs.ysscores.com/teams/128/6691732567930.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6691732567930.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6691732567930.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "سينجيدا",
@@ -5135,6 +5159,9 @@
       "flag": "https://imgs.ysscores.com/teams/128/17744533642983.png",
       "src": [
         "https://imgs.ysscores.com/teams/128/17744533642983.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
       ]
     },
     {
@@ -5142,6 +5169,9 @@
       "flag": "https://imgs.ysscores.com/teams/128/5731692998559.png",
       "src": [
         "https://imgs.ysscores.com/teams/128/5731692998559.png"
+      ],
+      "lg": [
+        "دوري روشن السعودي"
       ]
     },
     {
