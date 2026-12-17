@@ -26681,5 +26681,140 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الخليج × الدرعية",
+    "time": "2026-12-18T15:00:00",
+    "team1": {
+      "name": "الخليج",
+      "flag": "https://imgs.ysscores.com/teams/128/7451690299071.png"
+    },
+    "team2": {
+      "name": "الدرعية",
+      "flag": "https://imgs.ysscores.com/teams/128/17835195657588.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "التعاون × الفيصلي",
+    "time": "2026-12-18T16:45:00",
+    "team1": {
+      "name": "التعاون",
+      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
+    },
+    "team2": {
+      "name": "الفيصلي",
+      "flag": "https://imgs.ysscores.com/teams/128/5731692998559.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "بيراميدز × الهلال",
+    "time": "2026-12-18T18:00:00",
+    "team1": {
+      "name": "بيراميدز",
+      "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
+    },
+    "team2": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/17744533642983.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري التركي",
+    "title": "قاسم باشا × فنربخشة",
+    "time": "2026-12-18T19:00:00",
+    "team1": {
+      "name": "قاسم باشا",
+      "flag": "https://imgs.ysscores.com/teams/128/8131690127512.png"
+    },
+    "team2": {
+      "name": "فنربخشة",
+      "flag": "https://imgs.ysscores.com/teams/128/681690127723.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "فروزينوني × لاتسيو",
+    "time": "2026-12-18T19:30:00",
+    "team1": {
+      "name": "فروزينوني",
+      "flag": "https://imgs.ysscores.com/teams/128/5761690283004.png"
+    },
+    "team2": {
+      "name": "لاتسيو",
+      "flag": "https://imgs.ysscores.com/teams/128/5111690283002.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس الكونفيدرالية",
+    "title": "شباب بلوزداد × مانيما",
+    "time": "2026-12-18T21:00:00",
+    "team1": {
+      "name": "شباب بلوزداد",
+      "flag": "https://imgs.ysscores.com/teams/128/17843043734495.png"
+    },
+    "team2": {
+      "name": "مانيما",
+      "flag": "https://imgs.ysscores.com/teams/128/6691732567930.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "الترجي × بيترو أتلتيكو",
+    "time": "2026-12-18T21:00:00",
+    "team1": {
+      "name": "الترجي",
+      "flag": "https://imgs.ysscores.com/teams/128/9451695299186.png"
+    },
+    "team2": {
+      "name": "بيترو أتلتيكو",
+      "flag": "https://imgs.ysscores.com/teams/128/8531690370562.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الالماني",
+    "title": "بايرن ميونخ × فيردر بريمن",
+    "time": "2026-12-18T21:30:00",
+    "team1": {
+      "name": "بايرن ميونخ",
+      "flag": "https://imgs.ysscores.com/teams/128/2351690288818.png"
+    },
+    "team2": {
+      "name": "فيردر بريمن",
+      "flag": "https://imgs.ysscores.com/teams/128/9771690288817.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "ليتشي × إنتر ميلان",
+    "time": "2026-12-18T21:45:00",
+    "team1": {
+      "name": "ليتشي",
+      "flag": "https://imgs.ysscores.com/teams/128/9031690283003.png"
+    },
+    "team2": {
+      "name": "إنتر ميلان",
+      "flag": "https://imgs.ysscores.com/teams/128/3101690283003.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
