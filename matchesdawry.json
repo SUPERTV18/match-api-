@@ -26816,5 +26816,350 @@
     },
     "extra": false,
     "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "برينتفورد × نيوكاسل",
+    "time": "2026-12-19T14:30:00",
+    "team1": {
+      "name": "برينتفورد",
+      "flag": "https://imgs.ysscores.com/teams/128/4791690118957.png"
+    },
+    "team2": {
+      "name": "نيوكاسل",
+      "flag": "https://imgs.ysscores.com/teams/128/3721690119405.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "إشبيلية × راسينغ",
+    "time": "2026-12-19T15:00:00",
+    "team1": {
+      "name": "إشبيلية",
+      "flag": "https://imgs.ysscores.com/teams/128/6931690196743.png"
+    },
+    "team2": {
+      "name": "راسينغ",
+      "flag": "https://imgs.ysscores.com/teams/128/3011761516113.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "ساسولو × بارما",
+    "time": "2026-12-19T16:00:00",
+    "team1": {
+      "name": "ساسولو",
+      "flag": "https://imgs.ysscores.com/teams/128/731690283001.png"
+    },
+    "team2": {
+      "name": "بارما",
+      "flag": "https://imgs.ysscores.com/teams/128/4061690823331.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الالماني",
+    "title": "باير ليفركوزن × فرانكفورت",
+    "time": "2026-12-19T16:30:00",
+    "team1": {
+      "name": "باير ليفركوزن",
+      "flag": "https://imgs.ysscores.com/teams/128/7151690288816.png"
+    },
+    "team2": {
+      "name": "فرانكفورت",
+      "flag": "https://imgs.ysscores.com/teams/128/231690288818.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "بورنموث × كوفنتري",
+    "time": "2026-12-19T17:00:00",
+    "team1": {
+      "name": "بورنموث",
+      "flag": "https://imgs.ysscores.com/teams/128/7651690118769.png"
+    },
+    "team2": {
+      "name": "كوفنتري",
+      "flag": "https://imgs.ysscores.com/teams/128/3861690370535.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "ليدز يونايتد × فولهام",
+    "time": "2026-12-19T17:00:00",
+    "team1": {
+      "name": "ليدز يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png"
+    },
+    "team2": {
+      "name": "فولهام",
+      "flag": "https://imgs.ysscores.com/teams/128/4711690118927.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "مان سيتي × هال سيتي",
+    "time": "2026-12-19T17:00:00",
+    "team1": {
+      "name": "مان سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png"
+    },
+    "team2": {
+      "name": "هال سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "فالنسيا × إسبانيول",
+    "time": "2026-12-19T17:15:00",
+    "team1": {
+      "name": "فالنسيا",
+      "flag": "https://imgs.ysscores.com/teams/128/7881690196747.png"
+    },
+    "team2": {
+      "name": "إسبانيول",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690370529.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري التركي",
+    "title": "غلطة سراي × ألانيا سبور",
+    "time": "2026-12-19T18:00:00",
+    "team1": {
+      "name": "غلطة سراي",
+      "flag": "https://imgs.ysscores.com/teams/128/2081756067376.png"
+    },
+    "team2": {
+      "name": "ألانيا سبور",
+      "flag": "https://imgs.ysscores.com/teams/128/9541690127467.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "الزمالك × يانغ أفريكانز",
+    "time": "2026-12-19T18:00:00",
+    "team1": {
+      "name": "الزمالك",
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+    },
+    "team2": {
+      "name": "يانغ أفريكانز",
+      "flag": "https://imgs.ysscores.com/teams/128/2951692283216.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "الإفريقي × مولودية الجزائر",
+    "time": "2026-12-19T18:00:00",
+    "team1": {
+      "name": "الإفريقي",
+      "flag": "https://imgs.ysscores.com/teams/128/5191692795665.png"
+    },
+    "team2": {
+      "name": "مولودية الجزائر",
+      "flag": "https://imgs.ysscores.com/teams/128/7391693665631.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس السوبر السعودي",
+    "title": "القادسية × الأهلي",
+    "time": "2026-12-19T18:00:00",
+    "team1": {
+      "name": "القادسية",
+      "flag": "https://imgs.ysscores.com/teams/128/6611724280721.png"
+    },
+    "team2": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "السوبر القطري الإماراتي",
+    "title": "الريان × الوحدة",
+    "time": "2026-12-19T18:00:00",
+    "team1": {
+      "name": "الريان",
+      "flag": "https://imgs.ysscores.com/teams/128/8521718101575.png"
+    },
+    "team2": {
+      "name": "الوحدة",
+      "flag": "https://imgs.ysscores.com/teams/128/8811690300661.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "ميلان × كومو",
+    "time": "2026-12-19T19:00:00",
+    "team1": {
+      "name": "ميلان",
+      "flag": "https://imgs.ysscores.com/teams/128/3181690283002.png"
+    },
+    "team2": {
+      "name": "كومو",
+      "flag": "https://imgs.ysscores.com/teams/128/8641690823614.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "أوساسونا × فياريال",
+    "time": "2026-12-19T19:30:00",
+    "team1": {
+      "name": "أوساسونا",
+      "flag": "https://imgs.ysscores.com/teams/128/7961690196745.png"
+    },
+    "team2": {
+      "name": "فياريال",
+      "flag": "https://imgs.ysscores.com/teams/128/7121690196747.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الالماني",
+    "title": "لايبزيج × دورتموند",
+    "time": "2026-12-19T19:30:00",
+    "team1": {
+      "name": "لايبزيج",
+      "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png"
+    },
+    "team2": {
+      "name": "دورتموند",
+      "flag": "https://imgs.ysscores.com/teams/128/4201690288818.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "ليفربول × توتنهام",
+    "time": "2026-12-19T19:30:00",
+    "team1": {
+      "name": "ليفربول",
+      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png"
+    },
+    "team2": {
+      "name": "توتنهام",
+      "flag": "https://imgs.ysscores.com/teams/128/2501692467226.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس الكونفيدرالية",
+    "title": "الجيش الملكي × عزام يونايتد",
+    "time": "2026-12-19T21:00:00",
+    "team1": {
+      "name": "الجيش الملكي",
+      "flag": "https://imgs.ysscores.com/teams/128/4171692205946.png"
+    },
+    "team2": {
+      "name": "عزام يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/1591757108437.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس الكونفيدرالية",
+    "title": "ديربان سيتي × الأهلي طرابلس",
+    "time": "2026-12-19T21:00:00",
+    "team1": {
+      "name": "ديربان سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/811739395450.png"
+    },
+    "team2": {
+      "name": "الأهلي طرابلس",
+      "flag": "https://imgs.ysscores.com/teams/128/9531692282352.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "نهضة بركان × سيمبا",
+    "time": "2026-12-19T21:00:00",
+    "team1": {
+      "name": "نهضة بركان",
+      "flag": "https://imgs.ysscores.com/teams/128/17854447724936.png"
+    },
+    "team2": {
+      "name": "سيمبا",
+      "flag": "https://imgs.ysscores.com/teams/128/821694715302.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال افريقيا",
+    "title": "المغرب الفاسي × حوريا",
+    "time": "2026-12-19T21:00:00",
+    "team1": {
+      "name": "المغرب الفاسي",
+      "flag": "https://imgs.ysscores.com/teams/128/17869850204497.png"
+    },
+    "team2": {
+      "name": "حوريا",
+      "flag": "https://imgs.ysscores.com/teams/128/17959791599469.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الايطالي",
+    "title": "روما × يوفنتوس",
+    "time": "2026-12-19T21:45:00",
+    "team1": {
+      "name": "روما",
+      "flag": "https://imgs.ysscores.com/teams/128/17722024059541.png"
+    },
+    "team2": {
+      "name": "يوفنتوس",
+      "flag": "https://imgs.ysscores.com/teams/128/9331690283003.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "برشلونة × ريال سوسيداد",
+    "time": "2026-12-19T22:00:00",
+    "team1": {
+      "name": "برشلونة",
+      "flag": "https://imgs.ysscores.com/teams/128/9541690196746.png"
+    },
+    "team2": {
+      "name": "ريال سوسيداد",
+      "flag": "https://imgs.ysscores.com/teams/128/9441690196745.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
