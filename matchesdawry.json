@@ -27230,7 +27230,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "الكويت الرياضية",
+        "url": "go:KuwaitSP"
+      }
+    ]
   },
   {
     "league": "السوبر القطري الإماراتي",
