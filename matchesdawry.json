@@ -27262,7 +27262,20 @@
       "flag": "https://imgs.ysscores.com/teams/128/8811690300661.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "Dubai Sports 1",
+        "url": "go:dubaisp1"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:adsp1"
+      },
+      {
+        "name": "الكأس 1",
+        "url": "go:alkass1"
+      }
+    ]
   },
   {
     "league": "الدوري الايطالي",
