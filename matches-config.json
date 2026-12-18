@@ -268,7 +268,8 @@
       ],
       "lg": [
         "دوري ابطال اسيا للنخبة",
-        "دوري روشن السعودي"
+        "دوري روشن السعودي",
+        "كأس السوبر السعودي"
       ]
     },
     {
@@ -342,7 +343,13 @@
     },
     {
       "name": "الوحدة",
-      "flag": "https://imgs.ysscores.com/teams/128/8811690300661.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8811690300661.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8811690300661.png"
+      ],
+      "lg": [
+        "السوبر القطري الإماراتي"
+      ]
     },
     {
       "name": "الرائد",
@@ -437,7 +444,13 @@
     },
     {
       "name": "عزام يونايتد",
-      "flag": "https://imgs.ysscores.com/teams/128/1591757108437.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1591757108437.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1591757108437.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "فنربخشة",
@@ -451,7 +464,13 @@
     },
     {
       "name": "ألانيا سبور",
-      "flag": "https://imgs.ysscores.com/teams/128/9541690127467.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9541690127467.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9541690127467.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "الانوار",
@@ -606,7 +625,13 @@
     },
     {
       "name": "لايبزيج",
-      "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8361734715237.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8361734715237.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "انتر ميلان",
@@ -771,7 +796,8 @@
         "https://imgs.ysscores.com/teams/128/7971694082496.png"
       ],
       "lg": [
-        "الدوري المصري"
+        "الدوري المصري",
+        "دوري ابطال افريقيا"
       ]
     },
     {
@@ -931,7 +957,13 @@
     },
     {
       "name": "الريان",
-      "flag": "https://imgs.ysscores.com/teams/128/8521718101575.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8521718101575.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8521718101575.png"
+      ],
+      "lg": [
+        "السوبر القطري الإماراتي"
+      ]
     },
     {
       "name": "الجزيرة",
@@ -2427,7 +2459,13 @@
     },
     {
       "name": "الإفريقي",
-      "flag": "https://imgs.ysscores.com/teams/128/5191692795665.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5191692795665.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5191692795665.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
+      ]
     },
     {
       "name": "النجم الساحلي",
@@ -2931,7 +2969,13 @@
     },
     {
       "name": "المغرب الفاسي",
-      "flag": "https://imgs.ysscores.com/teams/128/17869850204497.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17869850204497.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17869850204497.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
+      ]
     },
     {
       "name": "الفتح الرباطي",
@@ -3043,7 +3087,13 @@
     },
     {
       "name": "مولودية الجزائر",
-      "flag": "https://imgs.ysscores.com/teams/128/7391693665631.png"
+      "flag": "https://imgs.ysscores.com/teams/128/7391693665631.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/7391693665631.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
+      ]
     },
     {
       "name": "صن داونز",
@@ -3263,7 +3313,13 @@
     },
     {
       "name": "الجيش الملكي",
-      "flag": "https://imgs.ysscores.com/teams/128/4171692205946.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4171692205946.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4171692205946.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "الدفاع الجديدي",
@@ -4795,7 +4851,13 @@
     },
     {
       "name": "الأهلي طرابلس",
-      "flag": "https://imgs.ysscores.com/teams/128/9531692282352.png"
+      "flag": "https://imgs.ysscores.com/teams/128/9531692282352.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/9531692282352.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "زاخو",
@@ -4907,11 +4969,23 @@
     },
     {
       "name": "ديربان سيتي",
-      "flag": "https://imgs.ysscores.com/teams/128/811739395450.png"
+      "flag": "https://imgs.ysscores.com/teams/128/811739395450.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/811739395450.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "يانغ أفريكانز",
-      "flag": "https://imgs.ysscores.com/teams/128/2951692283216.png"
+      "flag": "https://imgs.ysscores.com/teams/128/2951692283216.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/2951692283216.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
+      ]
     },
     {
       "name": "ويليتي",
@@ -4925,7 +4999,13 @@
     },
     {
       "name": "نهضة بركان",
-      "flag": "https://imgs.ysscores.com/teams/128/17854447724936.png"
+      "flag": "https://imgs.ysscores.com/teams/128/17854447724936.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/17854447724936.png"
+      ],
+      "lg": [
+        "دوري ابطال افريقيا"
+      ]
     },
     {
       "name": "كولومب سبورتيف",
@@ -5263,7 +5343,8 @@
       ],
       "lg": [
         "دوري ابطال اسيا للنخبة",
-        "دوري روشن السعودي"
+        "دوري روشن السعودي",
+        "كأس السوبر السعودي"
       ]
     },
     {
