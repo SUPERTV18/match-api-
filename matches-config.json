@@ -213,6 +213,29 @@
           "url": "go:Bein9low"
         }
       ]
+    },
+    {
+      "id": "tmxtlkf5m",
+      "name": "THMAN 3",
+      "desc": "",
+      "channels": [
+        {
+          "name": "MULTI",
+          "url": "go:server11"
+        },
+        {
+          "name": "HDR",
+          "url": "go:Thman3LOW"
+        },
+        {
+          "name": "FHD",
+          "url": "go:Thman3HD"
+        },
+        {
+          "name": "HD",
+          "url": "go:Thman3SD"
+        }
+      ]
     }
   ],
   "teams": [
