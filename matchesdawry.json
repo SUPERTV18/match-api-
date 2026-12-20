@@ -27766,15 +27766,11 @@
       },
       {
         "name": "MULTI",
-        "url": "go:Premfhd1"
+        "url": "go:Premfhd2"
       },
       {
         "name": "HD",
-        "url": "go:Premhd1"
-      },
-      {
-        "name": "SHASHA",
-        "url": "go:SHASHA2"
+        "url": "go:Premhd2"
       }
     ]
   },
