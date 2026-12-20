@@ -28105,7 +28105,24 @@
       "flag": "https://imgs.ysscores.com/teams/128/17877785272858.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "الكويت الرياضية",
+        "url": "go:KuwaitSP"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server11"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman3HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman3SD"
+      }
+    ]
   },
   {
     "league": "السوبر القطري الإماراتي",
