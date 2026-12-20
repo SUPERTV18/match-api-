@@ -310,7 +310,8 @@
         "https://imgs.ysscores.com/teams/128/3761719156653.png"
       ],
       "lg": [
-        "دوري ابطال اسيا للنخبة"
+        "دوري ابطال اسيا للنخبة",
+        "السوبر القطري الإماراتي"
       ]
     },
     {
@@ -862,7 +863,13 @@
     },
     {
       "name": "ريزه سبور",
-      "flag": "https://imgs.ysscores.com/teams/128/5931690127362.png"
+      "flag": "https://imgs.ysscores.com/teams/128/5931690127362.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/5931690127362.png"
+      ],
+      "lg": [
+        "الدوري التركي"
+      ]
     },
     {
       "name": "باشاك شهير",
@@ -990,7 +997,13 @@
     },
     {
       "name": "الجزيرة",
-      "flag": "https://imgs.ysscores.com/teams/128/4171716154082.png"
+      "flag": "https://imgs.ysscores.com/teams/128/4171716154082.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/4171716154082.png"
+      ],
+      "lg": [
+        "السوبر القطري الإماراتي"
+      ]
     },
     {
       "name": "المحرق",
@@ -1079,7 +1092,8 @@
         "https://imgs.ysscores.com/teams/128/17877785272858.png"
       ],
       "lg": [
-        "دوري روشن السعودي"
+        "دوري روشن السعودي",
+        "كأس السوبر السعودي"
       ]
     },
     {
@@ -1864,7 +1878,8 @@
         "https://imgs.ysscores.com/teams/128/4771690288817.png"
       ],
       "lg": [
-        "دوري المؤتمر الأوروبي"
+        "دوري المؤتمر الأوروبي",
+        "الدوري الالماني"
       ]
     },
     {
@@ -3298,7 +3313,13 @@
     },
     {
       "name": "يونيون برلين",
-      "flag": "https://imgs.ysscores.com/teams/128/6521690288816.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6521690288816.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6521690288816.png"
+      ],
+      "lg": [
+        "الدوري الالماني"
+      ]
     },
     {
       "name": "الجيل",
@@ -3370,7 +3391,13 @@
     },
     {
       "name": "الرجاء الرياضي",
-      "flag": "https://imgs.ysscores.com/teams/128/6421692794445.png"
+      "flag": "https://imgs.ysscores.com/teams/128/6421692794445.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/6421692794445.png"
+      ],
+      "lg": [
+        "كأس الكونفيدرالية"
+      ]
     },
     {
       "name": "إتحاد طنجة",
@@ -5355,7 +5382,8 @@
       ],
       "lg": [
         "دوري ابطال اسيا للنخبة",
-        "دوري روشن السعودي"
+        "دوري روشن السعودي",
+        "كأس السوبر السعودي"
       ]
     },
     {
