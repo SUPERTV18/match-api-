@@ -28548,7 +28548,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 2",
+        "url": "go:ALWAN2"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server9"
+      },
+      {
+        "name": "MULTI HDR",
+        "url": "go:Thman1LOW"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman1HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman1SD"
+      }
+    ]
   },
   {
     "league": "الدوري الاسباني",
