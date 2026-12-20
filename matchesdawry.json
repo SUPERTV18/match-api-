@@ -28487,5 +28487,80 @@
         "url": "go:Bein1low2"
       }
     ]
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الرياض × الهلال",
+    "time": "2026-12-21T16:45:00",
+    "team1": {
+      "name": "الرياض",
+      "flag": "https://imgs.ysscores.com/teams/128/7341730889148.png"
+    },
+    "team2": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري التركي",
+    "title": "طرابزون سبور × كوجالي",
+    "time": "2026-12-21T19:00:00",
+    "team1": {
+      "name": "طرابزون سبور",
+      "flag": "https://imgs.ysscores.com/teams/128/7531690127980.png"
+    },
+    "team2": {
+      "name": "كوجالي",
+      "flag": "https://imgs.ysscores.com/teams/128/17961604956988.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الاتحاد × الشباب",
+    "time": "2026-12-21T19:00:00",
+    "team1": {
+      "name": "الاتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+    },
+    "team2": {
+      "name": "الشباب",
+      "flag": "https://imgs.ysscores.com/teams/128/4261690298871.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الاسباني",
+    "title": "أتلتيك بلباو × ريال بيتيس",
+    "time": "2026-12-21T22:00:00",
+    "team1": {
+      "name": "أتلتيك بلباو",
+      "flag": "https://imgs.ysscores.com/teams/128/1061690197944.png"
+    },
+    "team2": {
+      "name": "ريال بيتيس",
+      "flag": "https://imgs.ysscores.com/teams/128/17645945054618.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "تشيلسي × أستون فيلا",
+    "time": "2026-12-21T22:00:00",
+    "team1": {
+      "name": "تشيلسي",
+      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png"
+    },
+    "team2": {
+      "name": "أستون فيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/9921723414870.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
