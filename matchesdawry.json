@@ -27966,7 +27966,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/8731690288819.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "MBC Action",
+        "url": "go:mbcaction"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   },
   {
     "league": "الدوري الاسباني",
