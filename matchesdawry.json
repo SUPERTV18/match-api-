@@ -28687,5 +28687,80 @@
         "url": "go:Bein1low2"
       }
     ]
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "أبو قير × وادي دجلة",
+    "time": "2026-12-22T17:00:00",
+    "team1": {
+      "name": "أبو قير",
+      "flag": "https://imgs.ysscores.com/teams/128/8611715098753.png"
+    },
+    "team2": {
+      "name": "وادي دجلة",
+      "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "بترول أسيوط × الشرقية إنبي",
+    "time": "2026-12-22T17:00:00",
+    "team1": {
+      "name": "بترول أسيوط",
+      "flag": "https://imgs.ysscores.com/teams/128/5831736286055.png"
+    },
+    "team2": {
+      "name": "الشرقية إنبي",
+      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "غزل المحلة × المقاولون العرب",
+    "time": "2026-12-22T20:00:00",
+    "team1": {
+      "name": "غزل المحلة",
+      "flag": "https://imgs.ysscores.com/teams/128/9801725831886.png"
+    },
+    "team2": {
+      "name": "المقاولون العرب",
+      "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "البنك الأهلي × القناة",
+    "time": "2026-12-22T20:00:00",
+    "team1": {
+      "name": "البنك الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png"
+    },
+    "team2": {
+      "name": "القناة",
+      "flag": "https://imgs.ysscores.com/teams/128/5821715097236.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس السوبر الإيطالي",
+    "title": "إنتر ميلان × لاتسيو",
+    "time": "2026-12-22T22:00:00",
+    "team1": {
+      "name": "إنتر ميلان",
+      "flag": "https://imgs.ysscores.com/teams/128/3101690283003.png"
+    },
+    "team2": {
+      "name": "لاتسيو",
+      "flag": "https://imgs.ysscores.com/teams/128/5111690283002.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
