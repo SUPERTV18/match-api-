@@ -28761,6 +28761,23 @@
       "flag": "https://imgs.ysscores.com/teams/128/5111690283002.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "MBC Action",
+        "url": "go:mbcaction"
+      },
+      {
+        "name": "MBC1",
+        "url": "go:mbc1"
+      },
+      {
+        "name": "MBC شاهد | رياضة",
+        "url": "go:ssc11"
+      }
+    ]
   }
 ]
