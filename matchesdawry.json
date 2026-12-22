@@ -28808,7 +28808,28 @@
       "flag": "https://imgs.ysscores.com/teams/128/17936673963456.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ALWAN 1",
+        "url": "go:ALWAN1"
+      },
+      {
+        "name": "الكويت الرياضية",
+        "url": "go:KuwaitSP"
+      },
+      {
+        "name": "MULTI",
+        "url": "go:server11"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Thman3HD"
+      },
+      {
+        "name": "HD",
+        "url": "go:Thman3SD"
+      }
+    ]
   },
   {
     "league": "الدوري المصري",
