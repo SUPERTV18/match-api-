@@ -28838,6 +28838,11 @@
       "flag": "https://imgs.ysscores.com/teams/128/5871731000840.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      }
+    ]
   }
 ]
