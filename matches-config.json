@@ -465,7 +465,13 @@
     },
     {
       "name": "زد",
-      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
+      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/8411694619351.png"
+      ],
+      "lg": [
+        "الدوري المصري"
+      ]
     },
     {
       "name": "عزام يونايتد",
