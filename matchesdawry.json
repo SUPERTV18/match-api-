@@ -28879,5 +28879,50 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الإتحاد × زد",
+    "time": "2026-12-24T17:00:00",
+    "team1": {
+      "name": "الإتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png"
+    },
+    "team2": {
+      "name": "زد",
+      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "سيراميكا × الأهلي",
+    "time": "2026-12-24T20:00:00",
+    "team1": {
+      "name": "سيراميكا",
+      "flag": "https://imgs.ysscores.com/teams/128/631694081965.png"
+    },
+    "team2": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "السويس بتروجيت × مودرن سبورت",
+    "time": "2026-12-24T20:00:00",
+    "team1": {
+      "name": "السويس بتروجيت",
+      "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
+    },
+    "team2": {
+      "name": "مودرن سبورت",
+      "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
