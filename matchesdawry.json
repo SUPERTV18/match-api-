@@ -28933,6 +28933,11 @@
       "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   }
 ]
