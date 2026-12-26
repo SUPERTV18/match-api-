@@ -29239,5 +29239,95 @@
         "url": "go:Bein1low"
       }
     ]
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "كوفنتري × تشيلسي",
+    "time": "2026-12-27T16:00:00",
+    "team1": {
+      "name": "كوفنتري",
+      "flag": "https://imgs.ysscores.com/teams/128/3861690370535.png"
+    },
+    "team2": {
+      "name": "تشيلسي",
+      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الشرقية إنبي × البنك الأهلي",
+    "time": "2026-12-27T17:00:00",
+    "team1": {
+      "name": "الشرقية إنبي",
+      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
+    },
+    "team2": {
+      "name": "البنك الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري ابطال اسيا للنخبة",
+    "title": "النصر × الوصل",
+    "time": "2026-12-27T18:00:00",
+    "team1": {
+      "name": "النصر",
+      "flag": "https://imgs.ysscores.com/teams/128/17936673963456.png"
+    },
+    "team2": {
+      "name": "الوصل",
+      "flag": "https://imgs.ysscores.com/teams/128/5291690300472.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "مان يونايتد × نوتينغهام",
+    "time": "2026-12-27T18:30:00",
+    "team1": {
+      "name": "مان يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4871690119302.png"
+    },
+    "team2": {
+      "name": "نوتينغهام",
+      "flag": "https://imgs.ysscores.com/teams/128/7741690119007.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "بيراميدز × الزمالك",
+    "time": "2026-12-27T20:00:00",
+    "team1": {
+      "name": "بيراميدز",
+      "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
+    },
+    "team2": {
+      "name": "الزمالك",
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "كريستال بالاس × أرسنال",
+    "time": "2026-12-27T21:00:00",
+    "team1": {
+      "name": "كريستال بالاس",
+      "flag": "https://imgs.ysscores.com/teams/128/6121690118883.png"
+    },
+    "team2": {
+      "name": "أرسنال",
+      "flag": "https://imgs.ysscores.com/teams/128/1701690118820.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
