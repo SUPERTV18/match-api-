@@ -29131,6 +29131,10 @@
         "url": "go:ALWAN1"
       },
       {
+        "name": "TOD",
+        "url": "go:TOD11"
+      },
+      {
         "name": "4K",
         "url": "go:server1"
       },
@@ -29145,10 +29149,6 @@
       {
         "name": "LOW",
         "url": "go:Bein1low"
-      },
-      {
-        "name": "LOW",
-        "url": "go:Bein1low2"
       }
     ]
   },
