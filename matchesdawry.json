@@ -29371,7 +29371,16 @@
       "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport",
+        "url": "go:ONTime1"
+      },
+      {
+        "name": "ON Sport MAX",
+        "url": "go:ONTime2"
+      }
+    ]
   },
   {
     "league": "الدوري الانجليزي",
