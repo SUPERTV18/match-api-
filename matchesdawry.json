@@ -29463,5 +29463,65 @@
         "url": "go:Bein1low"
       }
     ]
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الجونة × غزل المحلة",
+    "time": "2026-12-28T17:00:00",
+    "team1": {
+      "name": "الجونة",
+      "flag": "https://imgs.ysscores.com/teams/128/3751731169729.png"
+    },
+    "team2": {
+      "name": "غزل المحلة",
+      "flag": "https://imgs.ysscores.com/teams/128/9801725831886.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "المقاولون العرب × أبو قير",
+    "time": "2026-12-28T17:00:00",
+    "team1": {
+      "name": "المقاولون العرب",
+      "flag": "https://imgs.ysscores.com/teams/128/2721694082551.png"
+    },
+    "team2": {
+      "name": "أبو قير",
+      "flag": "https://imgs.ysscores.com/teams/128/8611715098753.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "القناة × السويس بتروجيت",
+    "time": "2026-12-28T20:00:00",
+    "team1": {
+      "name": "القناة",
+      "flag": "https://imgs.ysscores.com/teams/128/5821715097236.png"
+    },
+    "team2": {
+      "name": "السويس بتروجيت",
+      "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "الأهلي × الإتحاد",
+    "time": "2026-12-28T20:00:00",
+    "team1": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
+    },
+    "team2": {
+      "name": "الإتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/3771694082184.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
