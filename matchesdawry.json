@@ -29477,7 +29477,12 @@
       "flag": "https://imgs.ysscores.com/teams/128/9801725831886.png"
     },
     "extra": false,
-    "channels": []
+    "channels": [
+      {
+        "name": "ON Sport Plus",
+        "url": "go:ONTime3"
+      }
+    ]
   },
   {
     "league": "الدوري المصري",
