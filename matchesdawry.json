@@ -29543,5 +29543,110 @@
         "url": "go:ONTime1"
       }
     ]
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "وادي دجلة × بترول أسيوط",
+    "time": "2026-12-29T17:00:00",
+    "team1": {
+      "name": "وادي دجلة",
+      "flag": "https://imgs.ysscores.com/teams/128/2161728755640.png"
+    },
+    "team2": {
+      "name": "بترول أسيوط",
+      "flag": "https://imgs.ysscores.com/teams/128/5831736286055.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "طلائع الجيش × سيراميكا",
+    "time": "2026-12-29T17:00:00",
+    "team1": {
+      "name": "طلائع الجيش",
+      "flag": "https://imgs.ysscores.com/teams/128/5871731000840.png"
+    },
+    "team2": {
+      "name": "سيراميكا",
+      "flag": "https://imgs.ysscores.com/teams/128/631694081965.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "مودرن سبورت × المصري",
+    "time": "2026-12-29T20:00:00",
+    "team1": {
+      "name": "مودرن سبورت",
+      "flag": "https://imgs.ysscores.com/teams/128/5391724147326.png"
+    },
+    "team2": {
+      "name": "المصري",
+      "flag": "https://imgs.ysscores.com/teams/128/1521694644423.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري المصري",
+    "title": "زد × سموحة",
+    "time": "2026-12-29T20:00:00",
+    "team1": {
+      "name": "زد",
+      "flag": "https://imgs.ysscores.com/teams/128/8411694619351.png"
+    },
+    "team2": {
+      "name": "سموحة",
+      "flag": "https://imgs.ysscores.com/teams/128/481694082088.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "هال سيتي × ليدز يونايتد",
+    "time": "2026-12-29T21:30:00",
+    "team1": {
+      "name": "هال سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/3801690370535.png"
+    },
+    "team2": {
+      "name": "ليدز يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "توتنهام × برايتون",
+    "time": "2026-12-29T21:30:00",
+    "team1": {
+      "name": "توتنهام",
+      "flag": "https://imgs.ysscores.com/teams/128/2501692467226.png"
+    },
+    "team2": {
+      "name": "برايتون",
+      "flag": "https://imgs.ysscores.com/teams/128/2271696710594.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "إيفرتون × مان سيتي",
+    "time": "2026-12-29T22:15:00",
+    "team1": {
+      "name": "إيفرتون",
+      "flag": "https://imgs.ysscores.com/teams/128/8461690118694.png"
+    },
+    "team2": {
+      "name": "مان سيتي",
+      "flag": "https://imgs.ysscores.com/teams/128/4481690118308.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
