@@ -29711,16 +29711,12 @@
     "extra": false,
     "channels": [
       {
-        "name": "ALWAN 3",
-        "url": "go:ALWAN3"
+        "name": "SUPER TV 1",
+        "url": "go:supertv1"
       },
       {
         "name": "ALWAN 1",
         "url": "go:ALWAN1"
-      },
-      {
-        "name": "SUPER TV 1",
-        "url": "go:supertv1"
       },
       {
         "name": "TOD",
