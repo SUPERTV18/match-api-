@@ -29837,12 +29837,12 @@
     "extra": false,
     "channels": [
       {
-        "name": "FHD",
-        "url": "go:Bein4hd"
-      },
-      {
         "name": "ALWAN 3",
         "url": "go:ALWAN3"
+      },
+      {
+        "name": "FHD",
+        "url": "go:Bein4hd"
       },
       {
         "name": "HD",
