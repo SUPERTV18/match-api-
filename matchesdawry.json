@@ -29968,5 +29968,80 @@
         "url": "go:Bein3low"
       }
     ]
+  },
+  {
+    "league": "كأس مصر",
+    "title": "الزمالك × الشرقية إنبي",
+    "time": "2026-12-31T15:00:00",
+    "team1": {
+      "name": "الزمالك",
+      "flag": "https://imgs.ysscores.com/teams/128/7971694082496.png"
+    },
+    "team2": {
+      "name": "الشرقية إنبي",
+      "flag": "https://imgs.ysscores.com/teams/128/17874779322765.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس مصر",
+    "title": "بيراميدز × البنك الأهلي",
+    "time": "2026-12-31T15:00:00",
+    "team1": {
+      "name": "بيراميدز",
+      "flag": "https://imgs.ysscores.com/teams/128/5771692283569.png"
+    },
+    "team2": {
+      "name": "البنك الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/7591694081941.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الاتفاق × الفيحاء",
+    "time": "2026-12-31T15:10:00",
+    "team1": {
+      "name": "الاتفاق",
+      "flag": "https://imgs.ysscores.com/teams/128/1151690298845.png"
+    },
+    "team2": {
+      "name": "الفيحاء",
+      "flag": "https://imgs.ysscores.com/teams/128/9981690292497.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الخلود × الحزم",
+    "time": "2026-12-31T17:10:00",
+    "team1": {
+      "name": "الخلود",
+      "flag": "https://imgs.ysscores.com/teams/128/17877785272858.png"
+    },
+    "team2": {
+      "name": "الحزم",
+      "flag": "https://imgs.ysscores.com/teams/128/111690298803.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "الاتحاد × التعاون",
+    "time": "2026-12-31T19:00:00",
+    "team1": {
+      "name": "الاتحاد",
+      "flag": "https://imgs.ysscores.com/teams/128/2231690298782.png"
+    },
+    "team2": {
+      "name": "التعاون",
+      "flag": "https://imgs.ysscores.com/teams/128/9971724321815.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
