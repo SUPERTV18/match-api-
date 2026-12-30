@@ -29743,5 +29743,110 @@
         "url": "go:Bein1low2"
       }
     ]
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "كوفنتري × برينتفورد",
+    "time": "2026-12-30T21:30:00",
+    "team1": {
+      "name": "كوفنتري",
+      "flag": "https://imgs.ysscores.com/teams/128/3861690370535.png"
+    },
+    "team2": {
+      "name": "برينتفورد",
+      "flag": "https://imgs.ysscores.com/teams/128/4791690118957.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "كريستال بالاس × بورنموث",
+    "time": "2026-12-30T21:30:00",
+    "team1": {
+      "name": "كريستال بالاس",
+      "flag": "https://imgs.ysscores.com/teams/128/6121690118883.png"
+    },
+    "team2": {
+      "name": "بورنموث",
+      "flag": "https://imgs.ysscores.com/teams/128/7651690118769.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "فولهام × أرسنال",
+    "time": "2026-12-30T21:30:00",
+    "team1": {
+      "name": "فولهام",
+      "flag": "https://imgs.ysscores.com/teams/128/4711690118927.png"
+    },
+    "team2": {
+      "name": "أرسنال",
+      "flag": "https://imgs.ysscores.com/teams/128/1701690118820.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "مان يونايتد × سندرلاند",
+    "time": "2026-12-30T21:30:00",
+    "team1": {
+      "name": "مان يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4871690119302.png"
+    },
+    "team2": {
+      "name": "سندرلاند",
+      "flag": "https://imgs.ysscores.com/teams/128/10001690823905.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "نيوكاسل × نوتينغهام",
+    "time": "2026-12-30T21:30:00",
+    "team1": {
+      "name": "نيوكاسل",
+      "flag": "https://imgs.ysscores.com/teams/128/3721690119405.png"
+    },
+    "team2": {
+      "name": "نوتينغهام",
+      "flag": "https://imgs.ysscores.com/teams/128/7741690119007.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "أستون فيلا × ليفربول",
+    "time": "2026-12-30T22:15:00",
+    "team1": {
+      "name": "أستون فيلا",
+      "flag": "https://imgs.ysscores.com/teams/128/9921723414870.png"
+    },
+    "team2": {
+      "name": "ليفربول",
+      "flag": "https://imgs.ysscores.com/teams/128/4081724601375.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "إيبسويتش × تشيلسي",
+    "time": "2026-12-30T22:15:00",
+    "team1": {
+      "name": "إيبسويتش",
+      "flag": "https://imgs.ysscores.com/teams/128/8291690370545.png"
+    },
+    "team2": {
+      "name": "تشيلسي",
+      "flag": "https://imgs.ysscores.com/teams/128/2571690118280.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
