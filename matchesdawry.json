@@ -30074,5 +30074,80 @@
         "url": "go:Thman1SD"
       }
     ]
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "أبها × الفتح",
+    "time": "2027-01-01T14:50:00",
+    "team1": {
+      "name": "أبها",
+      "flag": "https://imgs.ysscores.com/teams/128/9091690299913.png"
+    },
+    "team2": {
+      "name": "الفتح",
+      "flag": "https://imgs.ysscores.com/teams/128/4171690300306.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "نيوم × الأهلي",
+    "time": "2027-01-01T16:00:00",
+    "team1": {
+      "name": "نيوم",
+      "flag": "https://imgs.ysscores.com/teams/128/9361751106662.png"
+    },
+    "team2": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9091751485160.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "كأس مصر",
+    "title": "الأهلي × السويس بتروجيت",
+    "time": "2027-01-01T17:00:00",
+    "team1": {
+      "name": "الأهلي",
+      "flag": "https://imgs.ysscores.com/teams/128/9591694714907.png"
+    },
+    "team2": {
+      "name": "السويس بتروجيت",
+      "flag": "https://imgs.ysscores.com/teams/128/17873555652953.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "دوري روشن السعودي",
+    "title": "النصر × الهلال",
+    "time": "2027-01-01T18:30:00",
+    "team1": {
+      "name": "النصر",
+      "flag": "https://imgs.ysscores.com/teams/128/17936673963456.png"
+    },
+    "team2": {
+      "name": "الهلال",
+      "flag": "https://imgs.ysscores.com/teams/128/8761690298716.png"
+    },
+    "extra": false,
+    "channels": []
+  },
+  {
+    "league": "الدوري الانجليزي",
+    "title": "ليدز يونايتد × إيفرتون",
+    "time": "2027-01-01T22:00:00",
+    "team1": {
+      "name": "ليدز يونايتد",
+      "flag": "https://imgs.ysscores.com/teams/128/4691690458244.png"
+    },
+    "team2": {
+      "name": "إيفرتون",
+      "flag": "https://imgs.ysscores.com/teams/128/8461690118694.png"
+    },
+    "extra": false,
+    "channels": []
   }
 ]
