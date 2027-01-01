@@ -1204,7 +1204,13 @@
     },
     {
       "name": "أنجيه",
-      "flag": "https://imgs.ysscores.com/teams/128/1121690370513.png"
+      "flag": "https://imgs.ysscores.com/teams/128/1121690370513.png",
+      "src": [
+        "https://imgs.ysscores.com/teams/128/1121690370513.png"
+      ],
+      "lg": [
+        "الدوري الفرنسي"
+      ]
     },
     {
       "name": "نادي باريس",
