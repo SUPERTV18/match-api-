@@ -240,6 +240,30 @@
           "url": "go:Thman3SD"
         }
       ]
+    },
+    {
+      "id": "tmyehon8a",
+      "name": "Premier 2",
+      "desc": "",
+      "channels": [
+        {
+          "name": "MULTI",
+          "url": "go:Premfhd2"
+        },
+        {
+          "name": "HD",
+          "url": "go:Premhd2"
+        },
+        {
+          "name": "SHASHA",
+          "url": "go:SHASHA1"
+        },
+        {
+          "name": "الرابعة 2",
+          "url": "go:alrabiaa2"
+        }
+      ],
+      "bundle": "prem2"
     }
   ],
   "teams": [
